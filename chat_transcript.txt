@@ -1,0 +1,3493 @@
+=== USER (node: f29b91a4-f347-4a0d-9ada-30271897266b) ===
+this is a problem a statement for a hackathon. 
+As a data analyst and engineer come up with a unique solutions and approach to solve this and I'm also provinding with data. Come up with the innovative approach visualization, data transformation and end result
+
+=== TOOL (node: 39062018-b230-467f-94e7-f69553c91521) ===
+The output of this plugin was redacted.
+
+=== TOOL (node: e5ac6bad-65f6-4dfa-9740-09b0e465a329) ===
+The output of this plugin was redacted.
+
+=== TOOL (node: befaa2dc-9db0-4d32-ae17-f2467ffbd303) ===
+The output of this plugin was redacted.
+
+=== TOOL (node: 4bc5ecb0-d8fe-4db6-b3bf-ce925a7c9ff2) ===
+The output of this plugin was redacted.
+
+=== ASSISTANT (node: b1efdfa4-e8fb-4278-98dd-1b1be8ced58f) ===
+# Hackathon Solution: Business Deviation Analysis & Commentary – Philips
+
+After reviewing your uploaded problem statement, I would approach this as a **Data Engineering + Statistical Analysis + Business Intelligence + AI-powered Decision Support** solution.
+
+The objective is not simply to compare actual advertising expenditure against budget. The real challenge is to identify:
+
+- Where Philips is spending more than it should.
+- Whether additional advertising expenditure is justified by sales growth.
+- Which product-country combinations are performing efficiently.
+- Where money is being wasted without generating corresponding sales.
+- What actions management should take to improve advertising ROI.
+
+My recommendation is to build an intelligent platform called:
+
+<box border radius="2xl" gap={3} padding={3}>
+  <box background="#0755C9" radius="lg" padding={3} theme="dark" gap={2}>
+    <title color="#FFFFFF" size="2xl">SpendSense AI</title>
+    <title color="#FFFFFF" size="lg" weight="medium">Intelligent Advertising Spend & Performance Analytics</title>
+    <text color="#E2ECFF" size="sm">From raw financial data to statistically validated business decisions.</text>
+    <row align="center" wrap="wrap" gap={2}>
+      <badge color="success">Data Engineering</badge>
+      <badge color="info">Predictive Analytics</badge>
+      <badge color="discovery">AI Commentary</badge>
+    </row>
+  </box>
+  **Core differentiator**
+
+  Instead of showing management where the budget was exceeded, show them where expenditure was not justified by sales performance, how significant the deviation is, and how to correct it.
+</box>
+
+## 1. Understanding the actual problem
+
+According to your presentation:
+
+| Business parameter | Requirement |
+|---|---|
+| Annual A&P spending | Approximately €650 million |
+| Product units | 18 |
+| Countries | 21 |
+| Data frequency | Monthly |
+| Comparison | Actual vs Budget |
+| Currency | Multiple local currencies |
+| Output | React executive dashboard |
+| Analysis | Statistical deviation detection |
+| Final ranking | 3 best and 3 worst product-country pairs in every market |
+
+The most important instruction is on page 3: higher advertising expenditure is not necessarily bad if sales have increased proportionately.
+
+The problem statement provides this formula:
+
+\[
+\text{Real Overspend} =
+A-\left(B\times\frac{S_a}{S_b}\right)
+\]
+
+Where:
+
+- \(A\) = Actual advertising spend
+- \(B\) = Budgeted advertising spend
+- \(S_a\) = Actual sales
+- \(S_b\) = Budgeted sales
+
+This is the foundation of the entire solution. <FileCite ref_id="turn0file0"/>
+
+### Example: Why ordinary budget comparison fails
+
+Imagine two product-country combinations:
+
+| Metric | Product A | Product B |
+|---|---:|---:|
+| Budget spend | €100K | €100K |
+| Actual spend | €130K | €120K |
+| Budget sales | €500K | €500K |
+| Actual sales | €650K | €500K |
+| Sales growth | 30% | 0% |
+| Allowed spend at actual sales | €130K | €100K |
+| Real overspend | €0 | €20K |
+
+A conventional dashboard flags both as overspending.
+
+Our solution identifies that Product A's additional spending is justified, while Product B has €20K of unexplained expenditure.
+
+**This distinction should be the central feature of your hackathon solution.**
+
+---
+
+
+
+=== ASSISTANT (node: db2a09c7-65a2-44a4-9187-26a26e2b5103) ===
+# Hackathon Solution: Business Deviation Analysis & Commentary – Philips
+
+After reviewing your uploaded problem statement, I would approach this as a **Data Engineering + Statistical Analysis + Business Intelligence + AI-powered Decision Support** solution.
+
+The objective is not simply to compare actual advertising expenditure against budget. The real challenge is to identify:
+
+- Where Philips is spending more than it should.
+- Whether additional advertising expenditure is justified by sales growth.
+- Which product-country combinations are performing efficiently.
+- Where money is being wasted without generating corresponding sales.
+- What actions management should take to improve advertising ROI.
+
+My recommendation is to build an intelligent platform called:
+
+<box border radius="2xl" gap={3} padding={3}>
+  <box background="#0755C9" radius="lg" padding={3} theme="dark" gap={2}>
+    <title color="#FFFFFF" size="2xl">SpendSense AI</title>
+    <title color="#FFFFFF" size="lg" weight="medium">Intelligent Advertising Spend & Performance Analytics</title>
+    <text color="#E2ECFF" size="sm">From raw financial data to statistically validated business decisions.</text>
+    <row align="center" wrap="wrap" gap={2}>
+      <badge color="success">Data Engineering</badge>
+      <badge color="info">Predictive Analytics</badge>
+      <badge color="discovery">AI Commentary</badge>
+    </row>
+  </box>
+  **Core differentiator**
+
+  Instead of showing management where the budget was exceeded, show them where expenditure was not justified by sales performance, how significant the deviation is, and how to correct it.
+</box>
+
+## 1. Understanding the actual problem
+
+According to your presentation:
+
+| Business parameter | Requirement |
+|---|---|
+| Annual A&P spending | Approximately €650 million |
+| Product units | 18 |
+| Countries | 21 |
+| Data frequency | Monthly |
+| Comparison | Actual vs Budget |
+| Currency | Multiple local currencies |
+| Output | React executive dashboard |
+| Analysis | Statistical deviation detection |
+| Final ranking | 3 best and 3 worst product-country pairs in every market |
+
+The most important instruction is on page 3: higher advertising expenditure is not necessarily bad if sales have increased proportionately.
+
+The problem statement provides this formula:
+
+\[
+\text{Real Overspend} =
+A-\left(B\times\frac{S_a}{S_b}\right)
+\]
+
+Where:
+
+- \(A\) = Actual advertising spend
+- \(B\) = Budgeted advertising spend
+- \(S_a\) = Actual sales
+- \(S_b\) = Budgeted sales
+
+This is the foundation of the entire solution. <FileCite ref_id="turn0file0"/>
+
+### Example: Why ordinary budget comparison fails
+
+Imagine two product-country combinations:
+
+| Metric | Product A | Product B |
+|---|---:|---:|
+| Budget spend | €100K | €100K |
+| Actual spend | €130K | €120K |
+| Budget sales | €500K | €500K |
+| Actual sales | €650K | €500K |
+| Sales growth | 30% | 0% |
+| Allowed spend at actual sales | €130K | €100K |
+| Real overspend | €0 | €20K |
+
+A conventional dashboard flags both as overspending.
+
+Our solution identifies that Product A's additional spending is justified, while Product B has €20K of unexplained expenditure.
+
+**This distinction should be the central feature of your hackathon solution.**
+
+---
+
+## 2. Our innovative solution architecture
+
+I recommend a pipeline with six stages.
+
+<box border radius="xl" padding={3} gap={3}>
+  <title size="lg">SpendSense AI – End-to-end architecture</title>
+  <box background="rgba(59,130,246,0.10)" radius="md" padding={3} align="center">
+    <icon name="file-spreadsheet" size="2xl" color="#3985E8"/>
+    **1. Raw Data Ingestion**
+
+    <text color="secondary" size="xs">Transactions · Products · Currencies · Markets</text>
+  </box>
+  <box align="center"><icon name="arrow-down" color="secondary" size="lg"/></box>
+  <box background="rgba(16,185,129,0.10)" radius="md" padding={3} align="center">
+    <icon name="workflow" size="2xl" color="#10A77A"/>
+    **2. ETL & Data Quality Engine**
+
+    <text color="secondary" size="xs">Cleaning · Validation · Mapping · Currency conversion</text>
+  </box>
+  <box align="center"><icon name="arrow-down" color="secondary" size="lg"/></box>
+  <box background="rgba(139,92,246,0.10)" radius="md" padding={3} align="center">
+    <icon name="calculator" size="2xl" color="#9570E8"/>
+    **3. Business Transformation Engine**
+
+    <text color="secondary" size="xs">Sales-adjusted budget · Real overspend · KPIs · ROI</text>
+  </box>
+  <box align="center"><icon name="arrow-down" color="secondary" size="lg"/></box>
+  <box background="rgba(245,158,11,0.10)" radius="md" padding={3} align="center">
+    <icon name="brain-circuit" size="2xl" color="#D99A25"/>
+    **4. Statistical Intelligence Engine**
+
+    <text color="secondary" size="xs">Anomaly detection · Trend analysis · Ranking · Forecasting</text>
+  </box>
+  <box align="center"><icon name="arrow-down" color="secondary" size="lg"/></box>
+  <box background="rgba(236,72,153,0.10)" radius="md" padding={3} align="center">
+    <icon name="sparkles" size="2xl" color="#DB65A5"/>
+    **5. AI Business Commentary**
+
+    <text color="secondary" size="xs">Root cause · Recommendations · Strategic actions</text>
+  </box>
+  <box align="center"><icon name="arrow-down" color="secondary" size="lg"/></box>
+  <box background="rgba(59,130,246,0.10)" radius="md" padding={3} align="center">
+    <icon name="monitor" size="2xl" color="#3985E8"/>
+    **6. React Executive Dashboard**
+
+    <text color="secondary" size="xs">Interactive analytics · Market rankings · Reports</text>
+  </box>
+</box>
+
+The key is to keep the statistical calculations deterministic and use AI to explain the verified results, rather than asking an LLM to calculate financial deviations.
+
+## 3. Data engineering: ETL and transformation
+
+This is where you can differentiate yourselves from other teams.
+
+The presentation specifically requires displaying data quality checks in the UI after ETL. Therefore, don't perform ETL silently in the backend. Make the transformation process visible.
+
+### Stage A: Understand the four Excel sheets
+
+The problem statement mentions these sheets:
+
+| Sheet | Purpose | Transformation |
+|---|---|---|
+| Transactions | Actual and budget financial data | Cleaning and aggregation |
+| Products | Product information | Product mapping |
+| Currencies | Currency exchange rates | Convert local currency into EUR |
+| Markets | Country-market mapping | Market classification |
+
+The actual column names and data types still need to be inspected in the workbook.
+
+### Stage B: Data cleaning
+
+Implement the following checks:
+
+| Check | What to detect | Action |
+|---|---|---|
+| Missing values | Null product, country, spend | Flag or quarantine |
+| Duplicates | Repeated transaction records | Identify before aggregation |
+| Currency validation | Missing exchange rates | Block conversion |
+| Invalid values | Negative or invalid spend/sales | Flag for review |
+| Referential integrity | Unknown product/country | Flag unmatched records |
+| Date validation | Invalid months or dates | Standardize |
+| Zero sales | Budget sales equal to zero | Handle separately |
+
+An important innovation: create a **Data Quality Scorecard**.
+
+<box border radius="lg" padding={3} gap={3}>
+  **Example: ETL quality report**
+
+  <row align="center" justify="between">
+    <text color="secondary" size="sm">Overall data quality</text>
+    <title color="success" size="xl" tabularNums>96.8%</title>
+  </row>
+  <box background="surface-tertiary" height="10px" radius="full" clip>
+    <box background="#16A36A" height="10px" width="96.8%" radius="full"/>
+  </box>
+  <grid columns={2} gap={2}>
+    <grid-item>
+      <title color="success" size="xl">98.2%</title>
+      <text color="secondary" size="xs">Completeness</text>
+    </grid-item>
+    <grid-item>
+      <title color="success" size="xl">99.1%</title>
+      <text color="secondary" size="xs">Currency mapping</text>
+    </grid-item>
+    <grid-item>
+      <title color="success" size="xl">97.5%</title>
+      <text color="secondary" size="xs">Product mapping</text>
+    </grid-item>
+    <grid-item>
+      <title color="warning" size="xl">3.2%</title>
+      <text color="secondary" size="xs">Records requiring review</text>
+    </grid-item>
+  </grid>
+  <divider color="subtle"/>
+  <row align="center" justify="between">
+    <text size="sm">Missing values</text>
+    <badge color="success">Passed</badge>
+  </row>
+  <row align="center" justify="between">
+    <text size="sm">Duplicate transactions</text>
+    <badge color="warning">Review required</badge>
+  </row>
+  <row align="center" justify="between">
+    <text size="sm">Exchange rate validation</text>
+    <badge color="success">Passed</badge>
+  </row>
+  <caption>Illustrative UI only; these are not measured results from your dataset.</caption>
+</box>
+
+**Why this is innovative:** Management can see not only the results, but also whether the underlying data is trustworthy.
+
+### Stage C: Business market mapping
+
+The presentation specifies an important rule:
+
+A transaction belongs to the shared `Business` market if either:
+
+- It is marked as global business.
+- Its market code is missing.
+
+Otherwise, map the country to its geographic market.
+
+Pseudocode:
+
+```python
+if is_global_business or market_code is None:
+    market = "Business"
+else:
+    market = market_mapping[country]
+```
+
+Do not simply drop records with missing market codes. They have a defined business meaning.
+
+### Stage D: Currency conversion
+
+All financial figures must be converted to euros before aggregation.
+
+The presentation says that the exchange rate represents how many local currency units one euro buys.
+
+Therefore:
+
+\[
+Amount_{EUR} = \frac{Amount_{Local}}{Rate}
+\]
+
+Example:
+
+- Local expenditure = ₹90,000
+- Rate = 90 INR per EUR
+
+\[
+Spend_{EUR} = 90000/90 = €1000
+\]
+
+Apply this consistently to actual spend, budget spend, actual sales and budget sales.
+
+### Stage E: Build the analytical dataset
+
+After cleaning and transformation, create a unified table.
+
+| Month | Market | Country | Product | Actual Spend € | Budget Spend € | Actual Sales € | Budget Sales € |
+|---|---|---|---|---:|---:|---:|---:|
+| Jan | Europe | Germany | Product A | 130K | 100K | 650K | 500K |
+| Jan | Asia | India | Product B | 120K | 100K | 500K | 500K |
+| Jan | Europe | France | Product C | 80K | 90K | 450K | 400K |
+
+*Illustrative records, not actual Philips data.*
+
+This becomes the central analytical table from which all visualizations, rankings and commentary are generated.
+
+---
+
+## 4. Advanced data transformation and analytical metrics
+
+This is the most important technical part of the solution.
+
+Don't stop at the real overspend formula. Build additional metrics to understand the business performance from multiple angles.
+
+### Metric 1: Sales-adjusted budget
+
+\[
+AdjustedBudget = BudgetSpend \times
+\frac{ActualSales}{BudgetSales}
+\]
+
+This establishes how much the company could reasonably have spent given its achieved sales.
+
+### Metric 2: Real overspend
+
+\[
+RealOverspend = ActualSpend - AdjustedBudget
+\]
+
+Interpretation:
+
+- Positive: spending beyond sales-adjusted allowance.
+- Negative: spending below sales-adjusted allowance.
+- Zero: spending exactly matches allowance.
+
+### Metric 3: Unexplained spend percentage
+
+\[
+UnexplainedSpend\% =
+\frac{RealOverspend}{AdjustedBudget}\times100
+\]
+
+This helps compare countries with very different expenditure levels.
+
+### Metric 4: Advertising spend efficiency
+
+\[
+SpendEfficiency =
+\frac{ActualSales}{ActualSpend}
+\]
+
+Compare this with budget efficiency:
+
+\[
+BudgetEfficiency =
+\frac{BudgetSales}{BudgetSpend}
+\]
+
+A falling spend efficiency indicates that advertising is generating less sales value per euro spent, although sales may also be affected by other factors.
+
+### Metric 5: Sales growth versus spending growth
+
+\[
+SalesGrowth\% =
+\frac{ActualSales-BudgetSales}{BudgetSales}\times100
+\]
+
+\[
+SpendGrowth\% =
+\frac{ActualSpend-BudgetSpend}{BudgetSpend}\times100
+\]
+
+\[
+GrowthGap = SpendGrowth\%-SalesGrowth\%
+\]
+
+A large positive growth gap signals that advertising spending has increased faster than sales.
+
+### Metric 6: Cumulative unexplained expenditure
+
+\[
+CumulativeOverspend =
+\sum_{m=1}^{12} RealOverspend_m
+\]
+
+This identifies product-country combinations where small monthly deviations accumulate into significant annual financial exposure.
+
+**Important:** Calculate aggregate metrics from the aggregated underlying amounts, not by taking unweighted averages of percentages.
+
+---
+
+## 5. Statistical intelligence: detecting real deviations
+
+This is where I would introduce something more innovative than a conventional Power BI-style dashboard.
+
+The system should distinguish between:
+
+1. Normal business variation.
+2. Significant unexplained spending.
+3. Extreme anomalies.
+4. Persistent deterioration.
+
+### Approach A: Robust Z-score using MAD
+
+Traditional Z-score can be influenced by extreme observations. Use Median Absolute Deviation (MAD) to detect unusual deviations.
+
+\[
+MAD = Median(|x_i-Median(x)|)
+\]
+
+\[
+RobustZ =
+\frac{0.6745(x-Median(x))}{MAD}
+\]
+
+Here, \(x\) is the sales-adjusted unexplained spending for the relevant comparison group.
+
+Suggested interpretation:
+
+| Robust Z-score | Interpretation |
+|---:|---|
+| Below -3 | Exceptionally favorable |
+| -3 to -2 | Favorable outlier |
+| -2 to +2 | Within normal range |
+| +2 to +3 | Potential concern |
+| Above +3 | Extreme adverse anomaly |
+
+Use this as a screening threshold, not as proof of financial wrongdoing.
+
+If MAD is zero, use an alternative dispersion measure or an absolute materiality threshold.
+
+### Approach B: Seasonal deviation detection
+
+Advertising expenditure is seasonal. For example, a campaign in November may naturally spend more than in February.
+
+Compare each month with the corresponding month in previous periods, or use a seasonal model if enough historical data exists.
+
+Useful methods:
+
+- Seasonal decomposition.
+- Rolling median.
+- Interquartile range (IQR).
+- Seasonal-adjusted residual analysis.
+
+### Approach C: Persistent overspend detection
+
+One unusual month may be explainable. Six consecutive months of unexplained spending deserve investigation.
+
+Implement:
+
+- Consecutive-month deviation counter.
+- Three-month moving average.
+- Cumulative deviation.
+- Change-point detection.
+
+### Our unique innovation: Spend Anomaly Confidence Score
+
+Combine several indicators into one explainable score.
+
+<box border radius="lg" padding={3} gap={2}>
+  **Proposed anomaly score**
+
+  \[
+  Score = 0.40Z + 0.30P + 0.20T + 0.10M
+  \]
+
+  Where the components are normalized to 0–100:
+
+  - Z = Statistical deviation severity.
+  - P = Persistence of the deviation.
+  - T = Sales-spend growth mismatch.
+  - M = Financial materiality.
+
+  <caption>Illustrative weights; calibrate them using historical data and business feedback.</caption>
+</box>
+
+This gives management a priority score to investigate the most important deviations first.
+
+It should be a prioritization score, not a probability that a transaction is fraudulent or incorrect.
+
+---
+
+## 6. Innovative visualizations for the React dashboard
+
+I would design the dashboard around management questions rather than simply displaying every available chart.
+
+### Dashboard 1: Executive overview
+
+<AsyncImage query="enterprise financial analytics executive dashboard blue white KPI cards revenue budget variance charts clean professional UI" aspectRatio="16:9" width="100%"/>
+
+Top KPI cards:
+
+- Total actual A&P expenditure.
+- Total budget A&P expenditure.
+- Total sales-adjusted budget.
+- Total real overspend.
+- Percentage of spend unexplained.
+- Number of high-risk product-country combinations.
+
+Below the cards:
+
+| Visualization | Business question |
+|---|---|
+| Actual vs adjusted budget | Are we spending more than justified? |
+| Monthly overspend trend | When are deviations occurring? |
+| Market contribution chart | Which markets contribute most? |
+| Top adverse deviations | Where should leadership investigate? |
+
+### Dashboard 2: Spend vs sales performance matrix
+
+<AsyncImage query="business analytics scatter plot quadrant chart sales growth advertising spend performance executive dashboard" aspectRatio="16:9" width="100%"/>
+
+This can be one of your strongest visualizations.
+
+Build a four-quadrant scatter plot:
+
+- X-axis: Sales growth percentage.
+- Y-axis: Advertising spend growth percentage.
+- Each dot: One product-country pair.
+- Dot size: Actual expenditure.
+- Dot color: Real overspend severity.
+
+| Quadrant | Interpretation | Recommended action |
+|---|---|---|
+| High sales growth, low spend growth | Efficient growth | Consider scaling |
+| High sales growth, high spend growth | Growth with higher investment | Validate ROI |
+| Low sales growth, high spend growth | Potentially inefficient spending | Investigate campaigns |
+| Low sales growth, low spend growth | Weak activity and weak growth | Review strategy |
+
+This is more informative than a normal bar chart because it exposes the relationship between spending and sales.
+
+### Dashboard 3: Market performance heatmap
+
+<AsyncImage query="professional business intelligence heatmap matrix product country performance financial analytics dashboard" aspectRatio="16:9" width="100%"/>
+
+Create a matrix:
+
+- Rows: Product units.
+- Columns: Countries.
+- Cell color: Sales-adjusted real overspend.
+- Tooltip: Actual spend, adjusted budget, sales growth, robust Z-score.
+
+This immediately reveals geographical clusters of inefficiency.
+
+### Dashboard 4: Monthly deviation analysis
+
+<AsyncImage query="financial analytics monthly budget versus actual variance line chart dashboard blue white enterprise" aspectRatio="16:9" width="100%"/>
+
+Plot:
+
+- Actual expenditure.
+- Original budget.
+- Sales-adjusted budget.
+- Real overspend.
+
+This lets executives see whether deviations are isolated or persistent.
+
+### Dashboard 5: Top 3 best and worst
+
+<AsyncImage query="executive business intelligence top performers worst performers leaderboard table dashboard financial analytics" aspectRatio="16:9" width="100%"/>
+
+Create a market selector and show:
+
+| Rank | Product + Country | Real overspend | Statistical status |
+|---|---|---:|---|
+| Best 1 | Product A – Germany | -€45K | Favorable |
+| Best 2 | Product C – India | -€30K | Favorable |
+| Best 3 | Product D – France | -€18K | Normal |
+| Worst 1 | Product B – Italy | +€85K | Extreme |
+| Worst 2 | Product E – Spain | +€62K | High |
+| Worst 3 | Product F – UK | +€49K | High |
+
+*Example values and rankings only.*
+
+One important refinement: rank pairs separately inside each market, using cumulative real overspend for the selected reporting period. Exclude or separately label pairs with insufficient data. Don't rank a tiny product unit as the best merely because its spending is negligible.
+
+---
+
+## 7. The most innovative feature: AI-powered business commentary
+
+This is where I would make SpendSense stand out.
+
+The problem statement explicitly asks for statistically backed commentary and actionable strategic recommendations.
+
+Instead of simply displaying:
+
+> Product B, Italy has €85K overspending.
+
+Generate an explanation:
+
+<box border radius="lg" padding={3} gap={3}>
+  <row align="center" justify="between">
+    **AI-generated business insight**
+    <badge color="danger">High priority</badge>
+  </row>
+  <title size="xl">Product B – Italy</title>
+  <grid columns={2} gap={2}>
+    <grid-item>
+      <text color="secondary" size="xs">Real overspend</text>
+      <title size="xl" color="danger" tabularNums>€85K</title>
+    </grid-item>
+    <grid-item>
+      <text color="secondary" size="xs">Sales growth</text>
+      <title size="xl" tabularNums>+2%</title>
+    </grid-item>
+    <grid-item>
+      <text color="secondary" size="xs">Spend growth</text>
+      <title size="xl" tabularNums>+27%</title>
+    </grid-item>
+    <grid-item>
+      <text color="secondary" size="xs">Anomaly score</text>
+      <title size="xl" tabularNums>91/100</title>
+    </grid-item>
+  </grid>
+  <divider color="subtle"/>
+  **What happened?**
+
+  Advertising expenditure increased significantly faster than sales. After adjusting the budget for actual sales performance, €85K remains unexplained.
+
+  **Possible contributing factors**
+
+  - Increased advertising expenditure without proportional sales growth.
+  - Potentially ineffective campaign allocation.
+  - Possible mismatch between campaign timing and sales conversion.
+
+  **Recommended actions**
+
+  1. Review campaign-level expenditure and conversion performance.
+  2. Audit high-cost advertising channels.
+  3. Reallocate a portion of the next campaign budget to better-performing product-country combinations.
+  4. Monitor the next two monthly periods.
+
+  <caption>Illustrative commentary based on hypothetical metrics. The actual causes require campaign-level data to verify.</caption>
+</box>
+
+### How do we generate this commentary?
+
+Use a hybrid architecture:
+
+<box border radius="lg" padding={3} gap={2}>
+  <box background="rgba(59,130,246,0.10)" radius="md" padding={3}>
+    **Statistical engine**
+
+    Calculates actual metrics, anomaly scores, trends and rankings.
+  </box>
+  <box align="center"><icon name="arrow-down" color="secondary"/></box>
+  <box background="rgba(16,185,129,0.10)" radius="md" padding={3}>
+    **Structured insight JSON**
+
+    Provides verified figures and the statistical reasons for each finding.
+  </box>
+  <box align="center"><icon name="arrow-down" color="secondary"/></box>
+  <box background="rgba(139,92,246,0.10)" radius="md" padding={3}>
+    **LLM commentary generator**
+
+    Converts the structured findings into readable business explanations and recommendations.
+  </box>
+  <box align="center"><icon name="arrow-down" color="secondary"/></box>
+  <box background="rgba(245,158,11,0.10)" radius="md" padding={3}>
+    **Executive decision**
+
+    Review, investigate, approve or reallocate spending.
+  </box>
+</box>
+
+I would use Python with an LLM API for this.
+
+The LLM should receive something like:
+
+```json
+{
+  "product": "Product B",
+  "country": "Italy",
+  "actual_spend": 185000,
+  "adjusted_budget": 100000,
+  "real_overspend": 85000,
+  "sales_growth": 2,
+  "spend_growth": 27,
+  "anomaly_score": 91,
+  "statistical_status": "HIGH"
+}
+```
+
+It then generates:
+
+- What happened?
+- Why is it important?
+- What might explain it?
+- What should management do?
+
+**Important innovation:** Every AI-generated statement should be linked to the underlying metrics. Never allow the LLM to invent a root cause that isn't supported by the data.
+
+---
+
+## 8. Additional innovative features to maximize the hackathon score
+
+These are the features I would prioritize beyond the expected deliverables.
+
+<box gap={3}>
+  <row align="start" gap={3}>
+    <AsyncImage query="business financial analytics what if scenario simulation dashboard sliders" aspectRatio="1:1" maxWidth="112px"/>
+    <box flex="1" gap={1}>
+      **1. What-if budget simulator** <badge color="success">High priority</badge>
+
+      Allow executives to simulate budget changes.
+
+      Example: What happens if Italy reduces unexplained expenditure by 15%?
+
+      Calculate potential savings, revised spending and projected budget impact.
+
+      **Implementation:** Python calculation engine + React sliders.
+    </box>
+  </row>
+  <divider color="subtle"/>
+  <row align="start" gap={3}>
+    <AsyncImage query="business financial analytics waterfall chart budget variance breakdown dashboard" aspectRatio="1:1" maxWidth="112px"/>
+    <box flex="1" gap={1}>
+      **2. Overspend contribution waterfall**
+
+      Break down the total real overspend by market, product and country.
+
+      Management can understand exactly which combinations contribute most to the total deviation.
+
+      **Implementation:** Plotly waterfall chart.
+    </box>
+  </row>
+  <divider color="subtle"/>
+  <row align="start" gap={3}>
+    <AsyncImage query="business intelligence predictive analytics forecasting chart confidence intervals dashboard" aspectRatio="1:1" maxWidth="112px"/>
+    <box flex="1" gap={1}>
+      **3. Early-warning system**
+
+      Identify product-country combinations likely to continue overspending.
+
+      Forecast next month's real overspend using historical trends and seasonal patterns.
+
+      **Implementation:** Exponential smoothing or suitable time-series models, subject to sufficient historical observations.
+    </box>
+  </row>
+  <divider color="subtle"/>
+  <row align="start" gap={3}>
+    <AsyncImage query="business analytics drill down interactive dashboard root cause analysis tree" aspectRatio="1:1" maxWidth="112px"/>
+    <box flex="1" gap={1}>
+      **4. Root-cause drill-down**
+
+      Click a market → product → country → month to investigate a deviation.
+
+      Show the exact calculations behind the reported overspend.
+
+      **Implementation:** React filters and a Python aggregation API.
+    </box>
+  </row>
+  <divider color="subtle"/>
+  <row align="start" gap={3}>
+    <AsyncImage query="business finance dashboard budget allocation recommendation optimization interface" aspectRatio="1:1" maxWidth="112px"/>
+    <box flex="1" gap={1}>
+      **5. Smart budget reallocation**
+
+      Identify potentially inefficient spending and suggest reallocating funds toward better-performing combinations.
+
+      Use constraints such as minimum market budgets, maximum reallocations and business priorities.
+
+      **Implementation:** Linear programming using SciPy or PuLP. Requires suitable sales-response or ROI assumptions.
+    </box>
+  </row>
+  <divider color="subtle"/>
+  <row align="start" gap={3}>
+    <AsyncImage query="AI generated financial executive report document dashboard business insights" aspectRatio="1:1" maxWidth="112px"/>
+    <box flex="1" gap={1}>
+      **6. Automated executive report**
+
+      Generate a downloadable monthly management report with KPIs, top deviations, commentary and recommended actions.
+
+      **Implementation:** Python + PDF/Excel export.
+    </box>
+  </row>
+</box>
+
+### My favourite feature: What-if simulator
+
+I would definitely include this in the final demonstration.
+
+Imagine an executive selecting:
+
+- Market: Europe
+- Product: Product B
+- Current unexplained expenditure: €85K
+- Proposed reduction: 15%
+
+The system calculates:
+
+\[
+PotentialSavings = 85000 \times 0.15
+\]
+
+\[
+= €12,750
+\]
+
+The dashboard immediately updates the simulated savings and revised deviation.
+
+This transforms your solution from a reporting dashboard into a decision-support platform.
+
+Remember, these are savings against unexplained expenditure, not guaranteed sales or profit improvements.
+
+---
+
+## 9. Recommended technology stack
+
+Considering the problem statement explicitly asks for a React application, I would use the following architecture.
+
+| Layer | Technology | Why |
+|---|---|---|
+| Frontend | React.js | Required interactive dashboard |
+| UI | Tailwind CSS + Shadcn UI | Professional interface |
+| Charts | Plotly.js / Recharts | Interactive visualizations |
+| Backend | Python + FastAPI | ETL and analytical APIs |
+| Data processing | Pandas + NumPy | Cleaning and transformations |
+| Statistics | SciPy + Statsmodels | Statistical analysis |
+| Forecasting | Statsmodels | Time-series forecasting |
+| Optimization | SciPy / PuLP | Budget allocation |
+| AI | LLM API | Business commentary |
+| Data storage | SQLite / PostgreSQL | Store transformed data and results |
+| Data export | OpenPyXL | Excel output |
+
+### Proposed project structure
+
+```text
+spendsense-ai/
+│
+├── frontend/
+│   ├── src/
+│   │   ├── components/
+│   │   │   ├── KPICards.jsx
+│   │   │   ├── SpendTrend.jsx
+│   │   │   ├── PerformanceMatrix.jsx
+│   │   │   ├── MarketRanking.jsx
+│   │   │   ├── AICommentary.jsx
+│   │   │   └── WhatIfSimulator.jsx
+│   │   │
+│   │   ├── pages/
+│   │   │   ├── Dashboard.jsx
+│   │   │   ├── DataQuality.jsx
+│   │   │   └── MarketAnalysis.jsx
+│   │   └── App.jsx
+│
+├── backend/
+│   ├── ingestion/
+│   │   └── load_excel.py
+│   │
+│   ├── etl/
+│   │   ├── cleaning.py
+│   │   ├── currency.py
+│   │   ├── market_mapping.py
+│   │   └── transformations.py
+│   │
+│   ├── analytics/
+│   │   ├── kpis.py
+│   │   ├── deviation.py
+│   │   ├── anomaly.py
+│   │   ├── rankings.py
+│   │   └── forecasting.py
+│   │
+│   ├── ai/
+│   │   └── commentary.py
+│   │
+│   ├── exports/
+│   │   └── excel_export.py
+│   │
+│   └── main.py
+│
+├── data/
+│   ├── raw/
+│   └── processed/
+│
+├── output/
+│   ├── transformed_data.xlsx
+│   └── dashboard_data.json
+│
+└── README.md
+```
+
+### Backend API design
+
+| Endpoint | Function |
+|---|---|
+| `POST /api/etl/run` | Load and transform Excel |
+| `GET /api/etl/quality` | Return data quality report |
+| `GET /api/dashboard/overview` | Return executive KPIs |
+| `GET /api/markets` | Return market-level analytics |
+| `GET /api/rankings/{market}` | Return 3 best and worst pairs |
+| `GET /api/deviations` | Return deviation analysis |
+| `GET /api/commentary` | Return generated commentary |
+| `POST /api/simulator` | Run what-if scenarios |
+| `GET /api/export` | Download transformed Excel |
+
+---
+
+## 10. What exactly should the final application look like?
+
+I would organize the React app into five main sections.
+
+<box border radius="xl" padding={3} gap={3}>
+  <row align="center" justify="between">
+    <title size="xl">SpendSense AI</title>
+    <badge color="success">Prototype layout</badge>
+  </row>
+  <row align="center" justify="between">
+    <text color="secondary" size="xs">PHILIPS · FINANCIAL INTELLIGENCE</text>
+    <text color="secondary" size="xs">FY 2026</text>
+  </row>
+  <divider color="subtle"/>
+  <row align="center" gap={2}>
+    <icon name="layout-dashboard" color="#3985E8"/>
+    **Executive Overview**
+  </row>
+  <grid columns={2} gap={2}>
+    <grid-item background="surface-secondary" padding={2} radius="md">
+      <text color="secondary" size="xs">Actual spend</text>
+      <title size="xl">€650M</title>
+    </grid-item>
+    <grid-item background="surface-secondary" padding={2} radius="md">
+      <text color="secondary" size="xs">Real overspend</text>
+      <title size="xl" color="danger">€XXM</title>
+    </grid-item>
+    <grid-item background="surface-secondary" padding={2} radius="md">
+      <text color="secondary" size="xs">Markets</text>
+      <title size="xl">21</title>
+    </grid-item>
+    <grid-item background="surface-secondary" padding={2} radius="md">
+      <text color="secondary" size="xs">Product units</text>
+      <title size="xl">18</title>
+    </grid-item>
+  </grid>
+  <caption>€XXM is a placeholder pending analysis of the actual workbook.</caption>
+  <divider color="subtle"/>
+  **Monthly real overspend**
+
+  <Chart content={{"chartType":"bar","meta":{"description":"Illustrative corrected variance values from the chart included in the problem statement, not verified company-wide financial amounts."},"xKey":"month","series":[{"dataKey":"variance","label":"Corrected variance","valuePrefix":"€","valueSuffix":"M"}],"data":[{"month":"Jan","variance":1.2},{"month":"Feb","variance":-0.8},{"month":"Mar","variance":0.6},{"month":"Apr","variance":1.5},{"month":"May","variance":-0.4},{"month":"Jun","variance":0.9},{"month":"Jul","variance":6.8},{"month":"Aug","variance":0.7},{"month":"Sep","variance":-1.1},{"month":"Oct","variance":1},{"month":"Nov","variance":0.3},{"month":"Dec","variance":-0.6}]}}/>
+  <text color="secondary" size="xs">The slide 2 chart shows July as the largest positive corrected variance (6.8), followed by April (1.5) and January (1.2). Its units and aggregation basis should be verified against the source workbook.</text>
+  <divider color="subtle"/>
+  **Performance analysis**
+  <box background="surface-secondary" radius="md" padding={2} gap={1}>
+    <row justify="between">
+      **Sales vs spend growth**
+      <badge>Explore</badge>
+    </row>
+    <text color="secondary" size="xs">Quadrant scatter plot, product-country performance matrix and market filters.</text>
+  </box>
+  <box background="surface-secondary" radius="md" padding={2} gap={1}>
+    <row justify="between">
+      **Best & worst performers**
+      <badge>Explore</badge>
+    </row>
+    <text color="secondary" size="xs">Market-specific top three and bottom three rankings.</text>
+  </box>
+  <box background="surface-secondary" radius="md" padding={2} gap={1}>
+    <row justify="between">
+      **AI business commentary**
+      <badge color="discovery">AI</badge>
+    </row>
+    <text color="secondary" size="xs">Insights, evidence, recommendations and anomaly explanations.</text>
+  </box>
+  <box background="surface-secondary" radius="md" padding={2} gap={1}>
+    <row justify="between">
+      **What-if simulator**
+      <badge color="success">Interactive</badge>
+    </row>
+    <text color="secondary" size="xs">Simulate spending reductions and potential savings.</text>
+  </box>
+</box>
+
+---
+
+## 11. How to approach the problem during the hackathon
+
+I would divide the work into four parallel workstreams.
+
+| Team member | Responsibility | Deliverable |
+|---|---|---|
+| Data Engineer | Excel ingestion, ETL, validation, currency and market mapping | Clean transformed Excel |
+| Data Analyst | KPI calculations, statistical deviation and rankings | Analytics JSON |
+| Backend / AI Developer | FastAPI, anomaly engine, AI commentary | API responses |
+| Frontend Developer | React dashboard, charts, filters and simulator | Working application |
+
+### Recommended implementation sequence
+
+<list connector="solid" marker="number" gap={2}>
+  <list-item>
+    **First: Understand and profile the dataset**
+
+    Inspect every sheet, column, data type, missing value and relationship. Identify the transaction grain.
+  </list-item>
+  <list-item>
+    **Second: Complete ETL**
+
+    Clean data, map markets, convert currencies and validate financial records.
+  </list-item>
+  <list-item>
+    **Third: Calculate business metrics**
+
+    Calculate adjusted budget, real overspend, growth gap and spend efficiency.
+  </list-item>
+  <list-item>
+    **Fourth: Statistical analysis**
+
+    Perform anomaly detection, seasonal analysis, persistence checks and market rankings.
+  </list-item>
+  <list-item>
+    **Fifth: Generate commentary**
+
+    Create structured, evidence-backed findings and strategic recommendations.
+  </list-item>
+  <list-item>
+    **Sixth: Build the React application**
+
+    Integrate KPIs, visualizations, market comparisons, AI commentary and the what-if simulator.
+  </list-item>
+  <list-item>
+    **Finally: Validate and export**
+
+    Verify calculations against independently computed totals and generate the required Excel and JSON files.
+  </list-item>
+</list>
+
+## 12. Strategic recommendations the system should generate
+
+The problem statement asks for strategic commentary to maximize the overall score. I would create a recommendation engine with rules such as:
+
+| Situation detected | Strategic recommendation |
+|---|---|
+| Sales grow faster than spending | Consider increasing investment in this product-country pair |
+| Spending grows faster than sales | Review advertising efficiency |
+| Persistent unexplained expenditure | Conduct a detailed campaign audit |
+| One-time extreme deviation | Investigate the specific month |
+| Consistently efficient spending | Study and replicate the approach in similar markets |
+| Strong seasonal performance | Align future budgets with seasonal demand |
+| High spend but weak sales performance | Review campaign strategy before allocating additional funds |
+
+These should be recommendations for investigation and action, not automatic budget decisions. The data provided does not establish advertising causality.
+
+## 13. What will make our solution different?
+
+Here is how I would position it against a conventional dashboard.
+
+| Conventional solution | Our proposed solution |
+|---|---|
+| Actual vs budget | Sales-adjusted actual vs budget |
+| Static variance charts | Statistical anomaly detection |
+| Manual data cleaning | Visible ETL quality monitoring |
+| Monthly reports | Continuous deviation monitoring |
+| Basic rankings | Risk-adjusted and statistically qualified rankings |
+| Static observations | AI-generated business commentary |
+| Historical reporting | Early-warning forecasting |
+| Financial summaries | Interactive what-if simulations |
+| Shows what happened | Explains what happened and recommends what to do |
+
+<box border radius="lg" padding={3} gap={2}>
+  <badge color="success">My recommended winning combination</badge>
+  **Focus on these five features first:**
+
+  1. Sales-adjusted real overspend engine.
+  2. Interactive ETL and data-quality scorecard.
+  3. Spend vs sales growth quadrant visualization.
+  4. Statistical anomaly detection with best/worst market rankings.
+  5. Evidence-backed AI commentary with a what-if simulator.
+
+  These five together demonstrate data engineering, analytical thinking, visualization, statistical knowledge and practical business value.
+</box>
+
+## 14. One important thing: I need the actual Excel dataset
+
+Your uploaded `participants.pptx` contains the problem statement and its business rules. It references another file named `advertising_promotion_data.xlsx`, with these four sheets:
+
+- transactions
+- products
+- currencies
+- markets
+
+However, that Excel workbook has not come through in the uploaded files yet.
+
+**Please upload `advertising_promotion_data.xlsx`.**
+
+Once you provide it, we can move from proposed architecture to actual data analysis. I can help you produce:
+
+1. **Dataset profiling:** Inspect every column, relationships, data types, missing values and anomalies.
+2. **Actual ETL:** Write the complete Python/Pandas pipeline for the four sheets.
+3. **Transformed Excel:** Produce the cleaned, currency-converted, market-mapped analytical dataset.
+4. **Statistical analysis:** Calculate actual overspend, statistical significance, rankings and trends.
+5. **Actual business insights:** Identify the three best and three worst product-country combinations in every market.
+6. **Visualization design:** Select charts based on what the actual data reveals.
+7. **JSON generation:** Produce the exact structured output required by the React application.
+8. **AI commentary:** Generate recommendations using actual calculated results.
+
+**My strongest recommendation:** Don't start building the frontend first. Understand the data, establish the correct financial calculations, and identify the most interesting business findings. Then build visualizations around those findings.
+
+That is how we can make this a genuine data-driven business intelligence solution rather than just another attractive dashboard.
+
+=== TOOL (node: 211b4fff-54e4-4b2a-8a7e-bc3e3167b2a9) ===
+The output of this plugin was redacted.
+
+=== ASSISTANT (node: 850603cf-e782-4138-99c1-7b991f086736) ===
+## 2. Our innovative solution architecture
+
+I recommend a pipeline with six stages.
+
+<box border radius="xl" padding={3} gap={3}>
+  <title size="lg">SpendSense AI – End-to-end architecture</title>
+  <box background="rgba(59,130,246,0.10)" radius="md" padding={3} align="center">
+    <icon name="file-spreadsheet" size="2xl" color="#3985E8"/>
+    **1. Raw Data Ingestion**
+
+    <text color="secondary" size="xs">Transactions · Products · Currencies · Markets</text>
+  </box>
+  <box align="center"><icon name="arrow-down" color="secondary" size="lg"/></box>
+  <box background="rgba(16,185,129,0.10)" radius="md" padding={3} align="center">
+    <icon name="workflow" size="2xl" color="#10A77A"/>
+    **2. ETL & Data Quality Engine**
+
+    <text color="secondary" size="xs">Cleaning · Validation · Mapping · Currency conversion</text>
+  </box>
+  <box align="center"><icon name="arrow-down" color="secondary" size="lg"/></box>
+  <box background="rgba(139,92,246,0.10)" radius="md" padding={3} align="center">
+    <icon name="calculator" size="2xl" color="#9570E8"/>
+    **3. Business Transformation Engine**
+
+    <text color="secondary" size="xs">Sales-adjusted budget · Real overspend · KPIs · ROI</text>
+  </box>
+  <box align="center"><icon name="arrow-down" color="secondary" size="lg"/></box>
+  <box background="rgba(245,158,11,0.10)" radius="md" padding={3} align="center">
+    <icon name="brain-circuit" size="2xl" color="#D99A25"/>
+    **4. Statistical Intelligence Engine**
+
+    <text color="secondary" size="xs">Anomaly detection · Trend analysis · Ranking · Forecasting</text>
+  </box>
+  <box align="center"><icon name="arrow-down" color="secondary" size="lg"/></box>
+  <box background="rgba(236,72,153,0.10)" radius="md" padding={3} align="center">
+    <icon name="sparkles" size="2xl" color="#DB65A5"/>
+    **5. AI Business Commentary**
+
+    <text color="secondary" size="xs">Root cause · Recommendations · Strategic actions</text>
+  </box>
+  <box align="center"><icon name="arrow-down" color="secondary" size="lg"/></box>
+  <box background="rgba(59,130,246,0.10)" radius="md" padding={3} align="center">
+    <icon name="monitor" size="2xl" color="#3985E8"/>
+    **6. React Executive Dashboard**
+
+    <text color="secondary" size="xs">Interactive analytics · Market rankings · Reports</text>
+  </box>
+</box>
+
+The key is to keep the statistical calculations deterministic and use AI to explain the verified results, rather than asking an LLM to calculate financial deviations.
+
+## 3. Data engineering: ETL and transformation
+
+This is where you can differentiate yourselves from other teams.
+
+The presentation specifically requires displaying data quality checks in the UI after ETL. Therefore, don't perform ETL silently in the backend. Make the transformation process visible.
+
+### Stage A: Understand the four Excel sheets
+
+The problem statement mentions these sheets:
+
+| Sheet | Purpose | Transformation |
+|---|---|---|
+| Transactions | Actual and budget financial data | Cleaning and aggregation |
+| Products | Product information | Product mapping |
+| Currencies | Currency exchange rates | Convert local currency into EUR |
+| Markets | Country-market mapping | Market classification |
+
+The actual column names and data types still need to be inspected in the workbook.
+
+### Stage B: Data cleaning
+
+Implement the following checks:
+
+| Check | What to detect | Action |
+|---|---|---|
+| Missing values | Null product, country, spend | Flag or quarantine |
+| Duplicates | Repeated transaction records | Identify before aggregation |
+| Currency validation | Missing exchange rates | Block conversion |
+| Invalid values | Negative or invalid spend/sales | Flag for review |
+| Referential integrity | Unknown product/country | Flag unmatched records |
+| Date validation | Invalid months or dates | Standardize |
+| Zero sales | Budget sales equal to zero | Handle separately |
+
+An important innovation: create a **Data Quality Scorecard**.
+
+<box border radius="lg" padding={3} gap={3}>
+  **Example: ETL quality report**
+
+  <row align="center" justify="between">
+    <text color="secondary" size="sm">Overall data quality</text>
+    <title color="success" size="xl" tabularNums>96.8%</title>
+  </row>
+  <box background="surface-tertiary" height="10px" radius="full" clip>
+    <box background="#16A36A" height="10px" width="96.8%" radius="full"/>
+  </box>
+  <grid columns={2} gap={2}>
+    <grid-item>
+      <title color="success" size="xl">98.2%</title>
+      <text color="secondary" size="xs">Completeness</text>
+    </grid-item>
+    <grid-item>
+      <title color="success" size="xl">99.1%</title>
+      <text color="secondary" size="xs">Currency mapping</text>
+    </grid-item>
+    <grid-item>
+      <title color="success" size="xl">97.5%</title>
+      <text color="secondary" size="xs">Product mapping</text>
+    </grid-item>
+    <grid-item>
+      <title color="warning" size="xl">3.2%</title>
+      <text color="secondary" size="xs">Records requiring review</text>
+    </grid-item>
+  </grid>
+  <divider color="subtle"/>
+  <row align="center" justify="between">
+    <text size="sm">Missing values</text>
+    <badge color="success">Passed</badge>
+  </row>
+  <row align="center" justify="between">
+    <text size="sm">Duplicate transactions</text>
+    <badge color="warning">Review required</badge>
+  </row>
+  <row align="center" justify="between">
+    <text size="sm">Exchange rate validation</text>
+    <badge color="success">Passed</badge>
+  </row>
+  <caption>Illustrative UI only; these are not measured results from your dataset.</caption>
+</box>
+
+**Why this is innovative:** Management can see not only the results, but also whether the underlying data is trustworthy.
+
+### Stage C: Business market mapping
+
+The presentation specifies an important rule:
+
+A transaction belongs to the shared `Business` market if either:
+
+- It is marked as global business.
+- Its market code is missing.
+
+Otherwise, map the country to its geographic market.
+
+Pseudocode:
+
+```python
+if is_global_business or market_code is None:
+    market = "Business"
+else:
+    market = market_mapping[country]
+```
+
+Do not simply drop records with missing market codes. They have a defined business meaning.
+
+### Stage D: Currency conversion
+
+All financial figures must be converted to euros before aggregation.
+
+The presentation says that the exchange rate represents how many local currency units one euro buys.
+
+Therefore:
+
+\[
+Amount_{EUR} = \frac{Amount_{Local}}{Rate}
+\]
+
+Example:
+
+- Local expenditure = ₹90,000
+- Rate = 90 INR per EUR
+
+\[
+Spend_{EUR} = 90000/90 = €1000
+\]
+
+Apply this consistently to actual spend, budget spend, actual sales and budget sales.
+
+### Stage E: Build the analytical dataset
+
+After cleaning and transformation, create a unified table.
+
+| Month | Market | Country | Product | Actual Spend € | Budget Spend € | Actual Sales € | Budget Sales € |
+|---|---|---|---|---:|---:|---:|---:|
+| Jan | Europe | Germany | Product A | 130K | 100K | 650K | 500K |
+| Jan | Asia | India | Product B | 120K | 100K | 500K | 500K |
+| Jan | Europe | France | Product C | 80K | 90K | 450K | 400K |
+
+*Illustrative records, not actual Philips data.*
+
+This becomes the central analytical table from which all visualizations, rankings and commentary are generated.
+
+---
+
+## 4. Advanced data transformation and analytical metrics
+
+This is the most important technical part of the solution.
+
+Don't stop at the real overspend formula. Build additional metrics to understand the business performance from multiple angles.
+
+### Metric 1: Sales-adjusted budget
+
+\[
+AdjustedBudget = BudgetSpend \times
+\frac{ActualSales}{BudgetSales}
+\]
+
+This establishes how much the company could reasonably have spent given its achieved sales.
+
+### Metric 2: Real overspend
+
+\[
+RealOverspend = ActualSpend - AdjustedBudget
+\]
+
+Interpretation:
+
+- Positive: spending beyond sales-adjusted allowance.
+- Negative: spending below sales-adjusted allowance.
+- Zero: spending exactly matches allowance.
+
+### Metric 3: Unexplained spend percentage
+
+\[
+UnexplainedSpend\% =
+\frac{RealOverspend}{AdjustedBudget}\times100
+\]
+
+This helps compare countries with very different expenditure levels.
+
+### Metric 4: Advertising spend efficiency
+
+\[
+SpendEfficiency =
+\frac{ActualSales}{ActualSpend}
+\]
+
+Compare this with budget efficiency:
+
+\[
+BudgetEfficiency =
+\frac{BudgetSales}{BudgetSpend}
+\]
+
+A falling spend efficiency indicates that advertising is generating less sales value per euro spent, although sales may also be affected by other factors.
+
+### Metric 5: Sales growth versus spending growth
+
+\[
+SalesGrowth\% =
+\frac{ActualSales-BudgetSales}{BudgetSales}\times100
+\]
+
+\[
+SpendGrowth\% =
+\frac{ActualSpend-BudgetSpend}{BudgetSpend}\times100
+\]
+
+\[
+GrowthGap = SpendGrowth\%-SalesGrowth\%
+\]
+
+A large positive growth gap signals that advertising spending has increased faster than sales.
+
+### Metric 6: Cumulative unexplained expenditure
+
+\[
+CumulativeOverspend =
+\sum_{m=1}^{12} RealOverspend_m
+\]
+
+This identifies product-country combinations where small monthly deviations accumulate into significant annual financial exposure.
+
+**Important:** Calculate aggregate metrics from the aggregated underlying amounts, not by taking unweighted averages of percentages.
+
+---
+
+## 5. Statistical intelligence: detecting real deviations
+
+This is where I would introduce something more innovative than a conventional Power BI-style dashboard.
+
+The system should distinguish between:
+
+1. Normal business variation.
+2. Significant unexplained spending.
+3. Extreme anomalies.
+4. Persistent deterioration.
+
+### Approach A: Robust Z-score using MAD
+
+Traditional Z-score can be influenced by extreme observations. Use Median Absolute Deviation (MAD) to detect unusual deviations.
+
+\[
+MAD = Median(|x_i-Median(x)|)
+\]
+
+\[
+RobustZ =
+\frac{0.6745(x-Median(x))}{MAD}
+\]
+
+Here, \(x\) is the sales-adjusted unexplained spending for the relevant comparison group.
+
+Suggested interpretation:
+
+| Robust Z-score | Interpretation |
+|---:|---|
+| Below -3 | Exceptionally favorable |
+| -3 to -2 | Favorable outlier |
+| -2 to +2 | Within normal range |
+| +2 to +3 | Potential concern |
+| Above +3 | Extreme adverse anomaly |
+
+Use this as a screening threshold, not as proof of financial wrongdoing.
+
+If MAD is zero, use an alternative dispersion measure or an absolute materiality threshold.
+
+### Approach B: Seasonal deviation detection
+
+Advertising expenditure is seasonal. For example, a campaign in November may naturally spend more than in February.
+
+Compare each month with the corresponding month in previous periods, or use a seasonal model if enough historical data exists.
+
+Useful methods:
+
+- Seasonal decomposition.
+- Rolling median.
+- Interquartile range (IQR).
+- Seasonal-adjusted residual analysis.
+
+### Approach C: Persistent overspend detection
+
+One unusual month may be explainable. Six consecutive months of unexplained spending deserve investigation.
+
+Implement:
+
+- Consecutive-month deviation counter.
+- Three-month moving average.
+- Cumulative deviation.
+- Change-point detection.
+
+### Our unique innovation: Spend Anomaly Confidence Score
+
+Combine several indicators into one explainable score.
+
+<box border radius="lg" padding={3} gap={2}>
+  **Proposed anomaly score**
+
+  \[
+  Score = 0.40Z + 0.30P + 0.20T + 0.10M
+  \]
+
+  Where the components are normalized to 0–100:
+
+  - Z = Statistical deviation severity.
+  - P = Persistence of the deviation.
+  - T = Sales-spend growth mismatch.
+  - M = Financial materiality.
+
+  <caption>Illustrative weights; calibrate them using historical data and business feedback.</caption>
+</box>
+
+This gives management a priority score to investigate the most important deviations first.
+
+It should be a prioritization score, not a probability that a transaction is fraudulent or incorrect.
+
+---
+
+## 6. Innovative visualizations for the React dashboard
+
+I would design the dashboard around management questions rather than simply displaying every available chart.
+
+### Dashboard 1: Executive overview
+
+<AsyncImage query="enterprise financial analytics executive dashboard blue white KPI cards revenue budget variance charts clean professional UI" aspectRatio="16:9" width="100%"/>
+
+Top KPI cards:
+
+- Total actual A&P expenditure.
+- Total budget A&P expenditure.
+- Total sales-adjusted budget.
+- Total real overspend.
+- Percentage of spend unexplained.
+- Number of high-risk product-country combinations.
+
+Below the cards:
+
+| Visualization | Business question |
+|---|---|
+| Actual vs adjusted budget | Are we spending more than justified? |
+| Monthly overspend trend | When are deviations occurring? |
+| Market contribution chart | Which markets contribute most? |
+| Top adverse deviations | Where should leadership investigate? |
+
+### Dashboard 2: Spend vs sales performance matrix
+
+<AsyncImage query="business analytics scatter plot quadrant chart sales growth advertising spend performance executive dashboard" aspectRatio="16:9" width="100%"/>
+
+This can be one of your strongest visualizations.
+
+Build a four-quadrant scatter plot:
+
+- X-axis: Sales growth percentage.
+- Y-axis: Advertising spend growth percentage.
+- Each dot: One product-country pair.
+- Dot size: Actual expenditure.
+- Dot color: Real overspend severity.
+
+| Quadrant | Interpretation | Recommended action |
+|---|---|---|
+| High sales growth, low spend growth | Efficient growth | Consider scaling |
+| High sales growth, high spend growth | Growth with higher investment | Validate ROI |
+| Low sales growth, high spend growth | Potentially inefficient spending | Investigate campaigns |
+| Low sales growth, low spend growth | Weak activity and weak growth | Review strategy |
+
+This is more informative than a normal bar chart because it exposes the relationship between spending and sales.
+
+### Dashboard 3: Market performance heatmap
+
+<AsyncImage query="professional business intelligence heatmap matrix product country performance financial analytics dashboard" aspectRatio="16:9" width="100%"/>
+
+Create a matrix:
+
+- Rows: Product units.
+- Columns: Countries.
+- Cell color: Sales-adjusted real overspend.
+- Tooltip: Actual spend, adjusted budget, sales growth, robust Z-score.
+
+This immediately reveals geographical clusters of inefficiency.
+
+### Dashboard 4: Monthly deviation analysis
+
+<AsyncImage query="financial analytics monthly budget versus actual variance line chart dashboard blue white enterprise" aspectRatio="16:9" width="100%"/>
+
+Plot:
+
+- Actual expenditure.
+- Original budget.
+- Sales-adjusted budget.
+- Real overspend.
+
+This lets executives see whether deviations are isolated or persistent.
+
+### Dashboard 5: Top 3 best and worst
+
+<AsyncImage query="executive business intelligence top performers worst performers leaderboard table dashboard financial analytics" aspectRatio="16:9" width="100%"/>
+
+Create a market selector and show:
+
+| Rank | Product + Country | Real overspend | Statistical status |
+|---|---|---:|---|
+| Best 1 | Product A – Germany | -€45K | Favorable |
+| Best 2 | Product C – India | -€30K | Favorable |
+| Best 3 | Product D – France | -€18K | Normal |
+| Worst 1 | Product B – Italy | +€85K | Extreme |
+| Worst 2 | Product E – Spain | +€62K | High |
+| Worst 3 | Product F – UK | +€49K | High |
+
+*Example values and rankings only.*
+
+One important refinement: rank pairs separately inside each market, using cumulative real overspend for the selected reporting period. Exclude or separately label pairs with insufficient data. Don't rank a tiny product unit as the best merely because its spending is negligible.
+
+---
+
+
+
+=== ASSISTANT (node: ea3b55b7-9260-424c-8e4a-a8505ea9fb79) ===
+## 7. The most innovative feature: AI-powered business commentary
+
+This is where I would make SpendSense stand out.
+
+The problem statement explicitly asks for statistically backed commentary and actionable strategic recommendations.
+
+Instead of simply displaying:
+
+> Product B, Italy has €85K overspending.
+
+Generate an explanation:
+
+<box border radius="lg" padding={3} gap={3}>
+  <row align="center" justify="between">
+    **AI-generated business insight**
+    <badge color="danger">High priority</badge>
+  </row>
+  <title size="xl">Product B – Italy</title>
+  <grid columns={2} gap={2}>
+    <grid-item>
+      <text color="secondary" size="xs">Real overspend</text>
+      <title size="xl" color="danger" tabularNums>€85K</title>
+    </grid-item>
+    <grid-item>
+      <text color="secondary" size="xs">Sales growth</text>
+      <title size="xl" tabularNums>+2%</title>
+    </grid-item>
+    <grid-item>
+      <text color="secondary" size="xs">Spend growth</text>
+      <title size="xl" tabularNums>+27%</title>
+    </grid-item>
+    <grid-item>
+      <text color="secondary" size="xs">Anomaly score</text>
+      <title size="xl" tabularNums>91/100</title>
+    </grid-item>
+  </grid>
+  <divider color="subtle"/>
+  **What happened?**
+
+  Advertising expenditure increased significantly faster than sales. After adjusting the budget for actual sales performance, €85K remains unexplained.
+
+  **Possible contributing factors**
+
+  - Increased advertising expenditure without proportional sales growth.
+  - Potentially ineffective campaign allocation.
+  - Possible mismatch between campaign timing and sales conversion.
+
+  **Recommended actions**
+
+  1. Review campaign-level expenditure and conversion performance.
+  2. Audit high-cost advertising channels.
+  3. Reallocate a portion of the next campaign budget to better-performing product-country combinations.
+  4. Monitor the next two monthly periods.
+
+  <caption>Illustrative commentary based on hypothetical metrics. The actual causes require campaign-level data to verify.</caption>
+</box>
+
+### How do we generate this commentary?
+
+Use a hybrid architecture:
+
+<box border radius="lg" padding={3} gap={2}>
+  <box background="rgba(59,130,246,0.10)" radius="md" padding={3}>
+    **Statistical engine**
+
+    Calculates actual metrics, anomaly scores, trends and rankings.
+  </box>
+  <box align="center"><icon name="arrow-down" color="secondary"/></box>
+  <box background="rgba(16,185,129,0.10)" radius="md" padding={3}>
+    **Structured insight JSON**
+
+    Provides verified figures and the statistical reasons for each finding.
+  </box>
+  <box align="center"><icon name="arrow-down" color="secondary"/></box>
+  <box background="rgba(139,92,246,0.10)" radius="md" padding={3}>
+    **LLM commentary generator**
+
+    Converts the structured findings into readable business explanations and recommendations.
+  </box>
+  <box align="center"><icon name="arrow-down" color="secondary"/></box>
+  <box background="rgba(245,158,11,0.10)" radius="md" padding={3}>
+    **Executive decision**
+
+    Review, investigate, approve or reallocate spending.
+  </box>
+</box>
+
+I would use Python with an LLM API for this.
+
+The LLM should receive something like:
+
+```json
+{
+  "product": "Product B",
+  "country": "Italy",
+  "actual_spend": 185000,
+  "adjusted_budget": 100000,
+  "real_overspend": 85000,
+  "sales_growth": 2,
+  "spend_growth": 27,
+  "anomaly_score": 91,
+  "statistical_status": "HIGH"
+}
+```
+
+It then generates:
+
+- What happened?
+- Why is it important?
+- What might explain it?
+- What should management do?
+
+**Important innovation:** Every AI-generated statement should be linked to the underlying metrics. Never allow the LLM to invent a root cause that isn't supported by the data.
+
+---
+
+## 8. Additional innovative features to maximize the hackathon score
+
+These are the features I would prioritize beyond the expected deliverables.
+
+<box gap={3}>
+  <row align="start" gap={3}>
+    <AsyncImage query="business financial analytics what if scenario simulation dashboard sliders" aspectRatio="1:1" maxWidth="112px"/>
+    <box flex="1" gap={1}>
+      **1. What-if budget simulator** <badge color="success">High priority</badge>
+
+      Allow executives to simulate budget changes.
+
+      Example: What happens if Italy reduces unexplained expenditure by 15%?
+
+      Calculate potential savings, revised spending and projected budget impact.
+
+      **Implementation:** Python calculation engine + React sliders.
+    </box>
+  </row>
+  <divider color="subtle"/>
+  <row align="start" gap={3}>
+    <AsyncImage query="business financial analytics waterfall chart budget variance breakdown dashboard" aspectRatio="1:1" maxWidth="112px"/>
+    <box flex="1" gap={1}>
+      **2. Overspend contribution waterfall**
+
+      Break down the total real overspend by market, product and country.
+
+      Management can understand exactly which combinations contribute most to the total deviation.
+
+      **Implementation:** Plotly waterfall chart.
+    </box>
+  </row>
+  <divider color="subtle"/>
+  <row align="start" gap={3}>
+    <AsyncImage query="business intelligence predictive analytics forecasting chart confidence intervals dashboard" aspectRatio="1:1" maxWidth="112px"/>
+    <box flex="1" gap={1}>
+      **3. Early-warning system**
+
+      Identify product-country combinations likely to continue overspending.
+
+      Forecast next month's real overspend using historical trends and seasonal patterns.
+
+      **Implementation:** Exponential smoothing or suitable time-series models, subject to sufficient historical observations.
+    </box>
+  </row>
+  <divider color="subtle"/>
+  <row align="start" gap={3}>
+    <AsyncImage query="business analytics drill down interactive dashboard root cause analysis tree" aspectRatio="1:1" maxWidth="112px"/>
+    <box flex="1" gap={1}>
+      **4. Root-cause drill-down**
+
+      Click a market → product → country → month to investigate a deviation.
+
+      Show the exact calculations behind the reported overspend.
+
+      **Implementation:** React filters and a Python aggregation API.
+    </box>
+  </row>
+  <divider color="subtle"/>
+  <row align="start" gap={3}>
+    <AsyncImage query="business finance dashboard budget allocation recommendation optimization interface" aspectRatio="1:1" maxWidth="112px"/>
+    <box flex="1" gap={1}>
+      **5. Smart budget reallocation**
+
+      Identify potentially inefficient spending and suggest reallocating funds toward better-performing combinations.
+
+      Use constraints such as minimum market budgets, maximum reallocations and business priorities.
+
+      **Implementation:** Linear programming using SciPy or PuLP. Requires suitable sales-response or ROI assumptions.
+    </box>
+  </row>
+  <divider color="subtle"/>
+  <row align="start" gap={3}>
+    <AsyncImage query="AI generated financial executive report document dashboard business insights" aspectRatio="1:1" maxWidth="112px"/>
+    <box flex="1" gap={1}>
+      **6. Automated executive report**
+
+      Generate a downloadable monthly management report with KPIs, top deviations, commentary and recommended actions.
+
+      **Implementation:** Python + PDF/Excel export.
+    </box>
+  </row>
+</box>
+
+### My favourite feature: What-if simulator
+
+I would definitely include this in the final demonstration.
+
+Imagine an executive selecting:
+
+- Market: Europe
+- Product: Product B
+- Current unexplained expenditure: €85K
+- Proposed reduction: 15%
+
+The system calculates:
+
+\[
+PotentialSavings = 85000 \times 0.15
+\]
+
+\[
+= €12,750
+\]
+
+The dashboard immediately updates the simulated savings and revised deviation.
+
+This transforms your solution from a reporting dashboard into a decision-support platform.
+
+Remember, these are savings against unexplained expenditure, not guaranteed sales or profit improvements.
+
+---
+
+## 9. Recommended technology stack
+
+Considering the problem statement explicitly asks for a React application, I would use the following architecture.
+
+| Layer | Technology | Why |
+|---|---|---|
+| Frontend | React.js | Required interactive dashboard |
+| UI | Tailwind CSS + Shadcn UI | Professional interface |
+| Charts | Plotly.js / Recharts | Interactive visualizations |
+| Backend | Python + FastAPI | ETL and analytical APIs |
+| Data processing | Pandas + NumPy | Cleaning and transformations |
+| Statistics | SciPy + Statsmodels | Statistical analysis |
+| Forecasting | Statsmodels | Time-series forecasting |
+| Optimization | SciPy / PuLP | Budget allocation |
+| AI | LLM API | Business commentary |
+| Data storage | SQLite / PostgreSQL | Store transformed data and results |
+| Data export | OpenPyXL | Excel output |
+
+### Proposed project structure
+
+```text
+spendsense-ai/
+│
+├── frontend/
+│   ├── src/
+│   │   ├── components/
+│   │   │   ├── KPICards.jsx
+│   │   │   ├── SpendTrend.jsx
+│   │   │   ├── PerformanceMatrix.jsx
+│   │   │   ├── MarketRanking.jsx
+│   │   │   ├── AICommentary.jsx
+│   │   │   └── WhatIfSimulator.jsx
+│   │   │
+│   │   ├── pages/
+│   │   │   ├── Dashboard.jsx
+│   │   │   ├── DataQuality.jsx
+│   │   │   └── MarketAnalysis.jsx
+│   │   └── App.jsx
+│
+├── backend/
+│   ├── ingestion/
+│   │   └── load_excel.py
+│   │
+│   ├── etl/
+│   │   ├── cleaning.py
+│   │   ├── currency.py
+│   │   ├── market_mapping.py
+│   │   └── transformations.py
+│   │
+│   ├── analytics/
+│   │   ├── kpis.py
+│   │   ├── deviation.py
+│   │   ├── anomaly.py
+│   │   ├── rankings.py
+│   │   └── forecasting.py
+│   │
+│   ├── ai/
+│   │   └── commentary.py
+│   │
+│   ├── exports/
+│   │   └── excel_export.py
+│   │
+│   └── main.py
+│
+├── data/
+│   ├── raw/
+│   └── processed/
+│
+├── output/
+│   ├── transformed_data.xlsx
+│   └── dashboard_data.json
+│
+└── README.md
+```
+
+### Backend API design
+
+| Endpoint | Function |
+|---|---|
+| `POST /api/etl/run` | Load and transform Excel |
+| `GET /api/etl/quality` | Return data quality report |
+| `GET /api/dashboard/overview` | Return executive KPIs |
+| `GET /api/markets` | Return market-level analytics |
+| `GET /api/rankings/{market}` | Return 3 best and worst pairs |
+| `GET /api/deviations` | Return deviation analysis |
+| `GET /api/commentary` | Return generated commentary |
+| `POST /api/simulator` | Run what-if scenarios |
+| `GET /api/export` | Download transformed Excel |
+
+---
+
+## 10. What exactly should the final application look like?
+
+I would organize the React app into five main sections.
+
+<box border radius="xl" padding={3} gap={3}>
+  <row align="center" justify="between">
+    <title size="xl">SpendSense AI</title>
+    <badge color="success">Prototype layout</badge>
+  </row>
+  <row align="center" justify="between">
+    <text color="secondary" size="xs">PHILIPS · FINANCIAL INTELLIGENCE</text>
+    <text color="secondary" size="xs">FY 2026</text>
+  </row>
+  <divider color="subtle"/>
+  <row align="center" gap={2}>
+    <icon name="layout-dashboard" color="#3985E8"/>
+    **Executive Overview**
+  </row>
+  <grid columns={2} gap={2}>
+    <grid-item background="surface-secondary" padding={2} radius="md">
+      <text color="secondary" size="xs">Actual spend</text>
+      <title size="xl">€650M</title>
+    </grid-item>
+    <grid-item background="surface-secondary" padding={2} radius="md">
+      <text color="secondary" size="xs">Real overspend</text>
+      <title size="xl" color="danger">€XXM</title>
+    </grid-item>
+    <grid-item background="surface-secondary" padding={2} radius="md">
+      <text color="secondary" size="xs">Markets</text>
+      <title size="xl">21</title>
+    </grid-item>
+    <grid-item background="surface-secondary" padding={2} radius="md">
+      <text color="secondary" size="xs">Product units</text>
+      <title size="xl">18</title>
+    </grid-item>
+  </grid>
+  <caption>€XXM is a placeholder pending analysis of the actual workbook.</caption>
+  <divider color="subtle"/>
+  **Monthly real overspend**
+
+  <Chart content={{"chartType":"bar","meta":{"description":"Illustrative corrected variance values from the chart included in the problem statement, not verified company-wide financial amounts."},"xKey":"month","series":[{"dataKey":"variance","label":"Corrected variance","valuePrefix":"€","valueSuffix":"M"}],"data":[{"month":"Jan","variance":1.2},{"month":"Feb","variance":-0.8},{"month":"Mar","variance":0.6},{"month":"Apr","variance":1.5},{"month":"May","variance":-0.4},{"month":"Jun","variance":0.9},{"month":"Jul","variance":6.8},{"month":"Aug","variance":0.7},{"month":"Sep","variance":-1.1},{"month":"Oct","variance":1},{"month":"Nov","variance":0.3},{"month":"Dec","variance":-0.6}]}}/>
+  <text color="secondary" size="xs">The slide 2 chart shows July as the largest positive corrected variance (6.8), followed by April (1.5) and January (1.2). Its units and aggregation basis should be verified against the source workbook.</text>
+  <divider color="subtle"/>
+  **Performance analysis**
+  <box background="surface-secondary" radius="md" padding={2} gap={1}>
+    <row justify="between">
+      **Sales vs spend growth**
+      <badge>Explore</badge>
+    </row>
+    <text color="secondary" size="xs">Quadrant scatter plot, product-country performance matrix and market filters.</text>
+  </box>
+  <box background="surface-secondary" radius="md" padding={2} gap={1}>
+    <row justify="between">
+      **Best & worst performers**
+      <badge>Explore</badge>
+    </row>
+    <text color="secondary" size="xs">Market-specific top three and bottom three rankings.</text>
+  </box>
+  <box background="surface-secondary" radius="md" padding={2} gap={1}>
+    <row justify="between">
+      **AI business commentary**
+      <badge color="discovery">AI</badge>
+    </row>
+    <text color="secondary" size="xs">Insights, evidence, recommendations and anomaly explanations.</text>
+  </box>
+  <box background="surface-secondary" radius="md" padding={2} gap={1}>
+    <row justify="between">
+      **What-if simulator**
+      <badge color="success">Interactive</badge>
+    </row>
+    <text color="secondary" size="xs">Simulate spending reductions and potential savings.</text>
+  </box>
+</box>
+
+---
+
+
+
+=== ASSISTANT (node: 6994d785-3bee-4159-83c2-dc288d96c2df) ===
+## 11. How to approach the problem during the hackathon
+
+I would divide the work into four parallel workstreams.
+
+| Team member | Responsibility | Deliverable |
+|---|---|---|
+| Data Engineer | Excel ingestion, ETL, validation, currency and market mapping | Clean transformed Excel |
+| Data Analyst | KPI calculations, statistical deviation and rankings | Analytics JSON |
+| Backend / AI Developer | FastAPI, anomaly engine, AI commentary | API responses |
+| Frontend Developer | React dashboard, charts, filters and simulator | Working application |
+
+### Recommended implementation sequence
+
+<list connector="solid" marker="number" gap={2}>
+  <list-item>
+    **First: Understand and profile the dataset**
+
+    Inspect every sheet, column, data type, missing value and relationship. Identify the transaction grain.
+  </list-item>
+  <list-item>
+    **Second: Complete ETL**
+
+    Clean data, map markets, convert currencies and validate financial records.
+  </list-item>
+  <list-item>
+    **Third: Calculate business metrics**
+
+    Calculate adjusted budget, real overspend, growth gap and spend efficiency.
+  </list-item>
+  <list-item>
+    **Fourth: Statistical analysis**
+
+    Perform anomaly detection, seasonal analysis, persistence checks and market rankings.
+  </list-item>
+  <list-item>
+    **Fifth: Generate commentary**
+
+    Create structured, evidence-backed findings and strategic recommendations.
+  </list-item>
+  <list-item>
+    **Sixth: Build the React application**
+
+    Integrate KPIs, visualizations, market comparisons, AI commentary and the what-if simulator.
+  </list-item>
+  <list-item>
+    **Finally: Validate and export**
+
+    Verify calculations against independently computed totals and generate the required Excel and JSON files.
+  </list-item>
+</list>
+
+## 12. Strategic recommendations the system should generate
+
+The problem statement asks for strategic commentary to maximize the overall score. I would create a recommendation engine with rules such as:
+
+| Situation detected | Strategic recommendation |
+|---|---|
+| Sales grow faster than spending | Consider increasing investment in this product-country pair |
+| Spending grows faster than sales | Review advertising efficiency |
+| Persistent unexplained expenditure | Conduct a detailed campaign audit |
+| One-time extreme deviation | Investigate the specific month |
+| Consistently efficient spending | Study and replicate the approach in similar markets |
+| Strong seasonal performance | Align future budgets with seasonal demand |
+| High spend but weak sales performance | Review campaign strategy before allocating additional funds |
+
+These should be recommendations for investigation and action, not automatic budget decisions. The data provided does not establish advertising causality.
+
+## 13. What will make our solution different?
+
+Here is how I would position it against a conventional dashboard.
+
+| Conventional solution | Our proposed solution |
+|---|---|
+| Actual vs budget | Sales-adjusted actual vs budget |
+| Static variance charts | Statistical anomaly detection |
+| Manual data cleaning | Visible ETL quality monitoring |
+| Monthly reports | Continuous deviation monitoring |
+| Basic rankings | Risk-adjusted and statistically qualified rankings |
+| Static observations | AI-generated business commentary |
+| Historical reporting | Early-warning forecasting |
+| Financial summaries | Interactive what-if simulations |
+| Shows what happened | Explains what happened and recommends what to do |
+
+<box border radius="lg" padding={3} gap={2}>
+  <badge color="success">My recommended winning combination</badge>
+  **Focus on these five features first:**
+
+  1. Sales-adjusted real overspend engine.
+  2. Interactive ETL and data-quality scorecard.
+  3. Spend vs sales growth quadrant visualization.
+  4. Statistical anomaly detection with best/worst market rankings.
+  5. Evidence-backed AI commentary with a what-if simulator.
+
+  These five together demonstrate data engineering, analytical thinking, visualization, statistical knowledge and practical business value.
+</box>
+
+## 14. One important thing: I need the actual Excel dataset
+
+Your uploaded `participants.pptx` contains the problem statement and its business rules. It references another file named `advertising_promotion_data.xlsx`, with these four sheets:
+
+- transactions
+- products
+- currencies
+- markets
+
+However, that Excel workbook has not come through in the uploaded files yet.
+
+**Please upload `advertising_promotion_data.xlsx`.**
+
+Once you provide it, we can move from proposed architecture to actual data analysis. I can help you produce:
+
+1. **Dataset profiling:** Inspect every column, relationships, data types, missing values and anomalies.
+2. **Actual ETL:** Write the complete Python/Pandas pipeline for the four sheets.
+3. **Transformed Excel:** Produce the cleaned, currency-converted, market-mapped analytical dataset.
+4. **Statistical analysis:** Calculate actual overspend, statistical significance, rankings and trends.
+5. **Actual business insights:** Identify the three best and three worst product-country combinations in every market.
+6. **Visualization design:** Select charts based on what the actual data reveals.
+7. **JSON generation:** Produce the exact structured output required by the React application.
+8. **AI commentary:** Generate recommendations using actual calculated results.
+
+**My strongest recommendation:** Don't start building the frontend first. Understand the data, establish the correct financial calculations, and identify the most interesting business findings. Then build visualizations around those findings.
+
+That is how we can make this a genuine data-driven business intelligence solution rather than just another attractive dashboard.
+
+=== USER (node: 4823766f-f9c4-4c5c-870e-17eba0c2380f) ===
+so now you have with the data set .. come up with approaches and why doing this
+
+=== ASSISTANT (node: 31e9d520-798a-4947-bef7-bcbec2b9e13d) ===
+# 1. What I found in your actual dataset
+
+I've now inspected the Excel workbook, including all four sheets. This changes the approach from a proposed solution into one based on the actual data structure.
+
+<box border radius="lg" padding={3} gap={3}>
+  <title size="lg">Dataset profile</title>
+  <grid columns={2} gap={3}>
+    <grid-item>
+      <title size="2xl" tabularNums>8,780</title>
+      <text color="secondary" size="xs">Transaction rows</text>
+    </grid-item>
+    <grid-item>
+      <title size="2xl" tabularNums>18</title>
+      <text color="secondary" size="xs">Product units</text>
+    </grid-item>
+    <grid-item>
+      <title size="2xl" tabularNums>21</title>
+      <text color="secondary" size="xs">Countries</text>
+    </grid-item>
+    <grid-item>
+      <title size="2xl" tabularNums>12</title>
+      <text color="secondary" size="xs">Months</text>
+    </grid-item>
+    <grid-item>
+      <title size="2xl" tabularNums>17</title>
+      <text color="secondary" size="xs">Currencies</text>
+    </grid-item>
+    <grid-item>
+      <title size="2xl" tabularNums>4</title>
+      <text color="secondary" size="xs">Financial metrics</text>
+    </grid-item>
+  </grid>
+  <divider color="subtle"/>
+  **Workbook structure**
+  | Sheet | Rows | Columns |
+  |---|---:|---:|
+  | transactions | 8,780 | 15 |
+  | products | 18 | 2 |
+  | currencies | 17 | 2 |
+  | markets | 6 | 2 |
+</box>
+
+## 2. Important discoveries that affect our solution
+
+These are actual observations from your uploaded data, not assumptions.
+
+### Discovery 1: Advertising expenditure is stored as negative values
+
+Your transactions contain two separate advertising metrics:
+
+- `Advertising & Promotion Local`
+- `Advertising & Promotion Central`
+
+Both contain negative accounting values.
+
+For example, the first transaction has local advertising actual expenditure of -262.24 AUD and budget expenditure of -250.58 AUD.
+
+**What should we do?**
+
+Convert advertising expenditure into positive financial values for analysis:
+
+\[
+Spend_{EUR} = \frac{-Amount_{Local}}{ExchangeRate}
+\]
+
+Why?
+
+Financial reporting often records expenses as negative ledger entries. However, executives understand expenditure more naturally as positive numbers.
+
+We should preserve the original signed values in the raw data and create separate normalized spending columns.
+
+### Discovery 2: The data contains two types of advertising expenditure
+
+This is very important.
+
+| Metric | Meaning |
+|---|---|
+| Advertising & Promotion Local | Local advertising expenditure |
+| Advertising & Promotion Central | Central advertising expenditure |
+
+We should combine both to calculate total A&P spending:
+
+\[
+Total\ A\&P = Local\ A\&P + Central\ A\&P
+\]
+
+After converting the amounts into positive EUR values.
+
+**Innovation:** Don't only display total advertising expenditure. Create a Local vs Central expenditure analysis.
+
+This helps management understand whether overspending originates from local market campaigns or centrally allocated expenditure.
+
+### Discovery 3: There are 28 duplicate transaction IDs
+
+I found 28 rows with repeated transaction IDs. These correspond to 14 duplicated records appearing twice.
+
+Why does this matter?
+
+If we directly aggregate the transactions, expenditure and sales from those duplicated rows will be counted twice.
+
+Our ETL should:
+
+1. Identify duplicate transaction IDs.
+2. Compare the records.
+3. Remove confirmed identical duplicates.
+4. Log the removed records.
+5. Preserve the audit trail.
+
+We should not blindly delete records based on similar amounts alone.
+
+### Discovery 4: Missing financial values
+
+I found:
+
+- 11 missing actual amounts.
+- 10 missing budget amounts.
+
+These should not automatically be replaced with zero.
+
+For example, a missing sales value could make the sales-adjusted budget calculation unreliable.
+
+Our system should quarantine or flag affected calculations and display their impact in the data quality report.
+
+### Discovery 5: Inconsistent market and business codes
+
+The dataset contains variations such as:
+
+- `WE` and `Western Europe`
+- `GR` and `Growth Markets`
+- `GRC` and `Greater China`
+- `Y`, `y`, ` Y ` in business indicators.
+- `NON`, `non` and `Non` in business codes.
+
+We should normalize whitespace and case, then map values through reference tables.
+
+There is also a particularly important business rule from the presentation: a row marked as global business, or without a specific market code, belongs to the shared `Business` market.
+
+We need to use the business indicator and the actual market-code semantics to implement this correctly, rather than relying only on the displayed market name.
+
+
+
+=== ASSISTANT (node: 7f893658-4853-42ed-9062-16ab337876fc) ===
+# 1. What I found in your actual dataset
+
+I've now inspected the Excel workbook, including all four sheets. This changes the approach from a proposed solution into one based on the actual data structure.
+
+<box border radius="lg" padding={3} gap={3}>
+  <title size="lg">Dataset profile</title>
+  <grid columns={2} gap={3}>
+    <grid-item>
+      <title size="2xl" tabularNums>8,780</title>
+      <text color="secondary" size="xs">Transaction rows</text>
+    </grid-item>
+    <grid-item>
+      <title size="2xl" tabularNums>18</title>
+      <text color="secondary" size="xs">Product units</text>
+    </grid-item>
+    <grid-item>
+      <title size="2xl" tabularNums>21</title>
+      <text color="secondary" size="xs">Countries</text>
+    </grid-item>
+    <grid-item>
+      <title size="2xl" tabularNums>12</title>
+      <text color="secondary" size="xs">Months</text>
+    </grid-item>
+    <grid-item>
+      <title size="2xl" tabularNums>17</title>
+      <text color="secondary" size="xs">Currencies</text>
+    </grid-item>
+    <grid-item>
+      <title size="2xl" tabularNums>4</title>
+      <text color="secondary" size="xs">Financial metrics</text>
+    </grid-item>
+  </grid>
+  <divider color="subtle"/>
+  **Workbook structure**
+  | Sheet | Rows | Columns |
+  |---|---:|---:|
+  | transactions | 8,780 | 15 |
+  | products | 18 | 2 |
+  | currencies | 17 | 2 |
+  | markets | 6 | 2 |
+</box>
+
+## 2. Important discoveries that affect our solution
+
+These are actual observations from your uploaded data, not assumptions.
+
+### Discovery 1: Advertising expenditure is stored as negative values
+
+Your transactions contain two separate advertising metrics:
+
+- `Advertising & Promotion Local`
+- `Advertising & Promotion Central`
+
+Both contain negative accounting values.
+
+For example, the first transaction has local advertising actual expenditure of -262.24 AUD and budget expenditure of -250.58 AUD.
+
+**What should we do?**
+
+Convert advertising expenditure into positive financial values for analysis:
+
+\[
+Spend_{EUR} = \frac{-Amount_{Local}}{ExchangeRate}
+\]
+
+Why?
+
+Financial reporting often records expenses as negative ledger entries. However, executives understand expenditure more naturally as positive numbers.
+
+We should preserve the original signed values in the raw data and create separate normalized spending columns.
+
+### Discovery 2: The data contains two types of advertising expenditure
+
+This is very important.
+
+| Metric | Meaning |
+|---|---|
+| Advertising & Promotion Local | Local advertising expenditure |
+| Advertising & Promotion Central | Central advertising expenditure |
+
+We should combine both to calculate total A&P spending:
+
+\[
+Total\ A\&P = Local\ A\&P + Central\ A\&P
+\]
+
+After converting the amounts into positive EUR values.
+
+**Innovation:** Don't only display total advertising expenditure. Create a Local vs Central expenditure analysis.
+
+This helps management understand whether overspending originates from local market campaigns or centrally allocated expenditure.
+
+### Discovery 3: There are 28 duplicate transaction IDs
+
+I found 28 rows with repeated transaction IDs. These correspond to 14 duplicated records appearing twice.
+
+Why does this matter?
+
+If we directly aggregate the transactions, expenditure and sales from those duplicated rows will be counted twice.
+
+Our ETL should:
+
+1. Identify duplicate transaction IDs.
+2. Compare the records.
+3. Remove confirmed identical duplicates.
+4. Log the removed records.
+5. Preserve the audit trail.
+
+We should not blindly delete records based on similar amounts alone.
+
+### Discovery 4: Missing financial values
+
+I found:
+
+- 11 missing actual amounts.
+- 10 missing budget amounts.
+
+These should not automatically be replaced with zero.
+
+For example, a missing sales value could make the sales-adjusted budget calculation unreliable.
+
+Our system should quarantine or flag affected calculations and display their impact in the data quality report.
+
+### Discovery 5: Inconsistent market and business codes
+
+The dataset contains variations such as:
+
+- `WE` and `Western Europe`
+- `GR` and `Growth Markets`
+- `GRC` and `Greater China`
+- `Y`, `y`, ` Y ` in business indicators.
+- `NON`, `non` and `Non` in business codes.
+
+We should normalize whitespace and case, then map values through reference tables.
+
+There is also a particularly important business rule from the presentation: a row marked as global business, or without a specific market code, belongs to the shared `Business` market.
+
+We need to use the business indicator and the actual market-code semantics to implement this correctly, rather than relying only on the displayed market name.
+
+# 3. Recommended ETL approach for this exact workbook
+
+I would use the following transformation sequence.
+
+<box border radius="lg" padding={3} gap={2}>
+  **Raw transaction data**
+
+  <text color="secondary" size="xs">8,780 records before cleaning</text>
+  <box background="surface-secondary" radius="md" padding={2} align="center">
+    Remove 28 duplicate rows
+  </box>
+  <box align="center"><icon name="arrow-down" color="secondary"/></box>
+  <box background="surface-secondary" radius="md" padding={2} align="center">
+    Normalize business codes, market labels and metric names
+  </box>
+  <box align="center"><icon name="arrow-down" color="secondary"/></box>
+  <box background="surface-secondary" radius="md" padding={2} align="center">
+    Join products, currencies and market reference tables
+  </box>
+  <box align="center"><icon name="arrow-down" color="secondary"/></box>
+  <box background="surface-secondary" radius="md" padding={2} align="center">
+    Convert financial values to EUR and normalize expense signs
+  </box>
+  <box align="center"><icon name="arrow-down" color="secondary"/></box>
+  <box background="surface-secondary" radius="md" padding={2} align="center">
+    Pivot financial metrics and aggregate across channels/cost centers
+  </box>
+  <box align="center"><icon name="arrow-down" color="secondary"/></box>
+  <box background="rgba(16,185,129,0.10)" radius="md" padding={3} align="center">
+    **Final analytical dataset**
+
+    <text color="secondary" size="xs">Product × Country × Market × Month</text>
+  </box>
+</box>
+
+### Step 1. Normalize the financial metrics
+
+Create these four analytical columns:
+
+| Original metric | New column |
+|---|---|
+| Advertising & Promotion Local | `local_ap_actual_eur` |
+| Advertising & Promotion Central | `central_ap_actual_eur` |
+| Total Sales | `actual_sales_eur` |
+| Total Sales budget | `budget_sales_eur` |
+
+Also create their corresponding budget expenditure columns.
+
+Keep `Other Selling Expenses` separate. It is not part of the A&P calculation requested by the problem statement.
+
+### Step 2. Correctly classify markets
+
+I recommend using the reference market table as the source of truth.
+
+Based on the observed codes, normalize:
+
+| Transaction business code | Market |
+|---|---|
+| WEU | Western Europe |
+| GCH | Greater China |
+| NAM | North America |
+| CEE | Central Eastern Europe |
+| GRM | Growth Markets |
+| NON | Business |
+
+Also, whenever `business_indicator = Y`, assign the row to `Business`, regardless of its ordinary market mapping.
+
+This means the `Business` market contains both global-business rows and rows without a specific market code.
+
+The dataset has 1,672 rows meeting one of these two conditions after duplicate removal.
+
+### Step 3. Convert currency
+
+Join the currency table using `currency_description`.
+
+```python
+df["actual_eur"] = (
+    df["actual_amount_local_currency"]
+    / df["local_currency_per_eur"]
+)
+```
+
+For A&P expenditure, multiply by -1 after conversion.
+
+For sales, retain the positive sign.
+
+### Step 4. Aggregate data
+
+The raw data is distributed across sales channels and cost centers.
+
+For example, one product in Germany may have:
+
+- Online advertising.
+- Retail advertising.
+- Distributor advertising.
+- Central advertising allocations.
+- Sales from all three channels.
+
+Aggregate these before comparing sales with expenditure.
+
+The analytical grain should be:
+
+```text
+Month
+  └── Market
+       └── Country
+            └── Product
+                 ├── Local A&P actual
+                 ├── Local A&P budget
+                 ├── Central A&P actual
+                 ├── Central A&P budget
+                 ├── Total A&P actual
+                 ├── Total A&P budget
+                 ├── Actual sales
+                 └── Budget sales
+```
+
+### Step 5. Missing-data handling
+
+Create two versions of the output:
+
+- `transformed_data.xlsx`: includes quality flags and original records.
+- `analytics_data.json`: contains validated analytical records and their calculation status.
+
+For a group with missing actual or budget amounts, don't silently substitute zero. Mark its relevant financial metric as incomplete.
+
+---
+
+# 4. What the actual numbers are already telling us
+
+Here are some preliminary findings calculated after deduplication, currency conversion and the market mapping described above.
+
+<box border radius="lg" padding={3} gap={3}>
+  <title size="lg">Preliminary financial overview</title>
+  <badge color="warning">Incomplete records excluded from this comparison</badge>
+  <grid columns={2} gap={3}>
+    <grid-item>
+      <text color="secondary" size="xs">Actual A&P spend</text>
+      <title size="2xl" tabularNums>632,088</title>
+      <text color="secondary" size="xs">EUR units as stored</text>
+    </grid-item>
+    <grid-item>
+      <text color="secondary" size="xs">Budget A&P spend</text>
+      <title size="2xl" tabularNums>639,628</title>
+      <text color="secondary" size="xs">EUR units as stored</text>
+    </grid-item>
+    <grid-item>
+      <text color="secondary" size="xs">Sales-adjusted budget</text>
+      <title size="2xl" tabularNums>637,431</title>
+    </grid-item>
+    <grid-item>
+      <text color="secondary" size="xs">Real overspend</text>
+      <title size="2xl" color="success" tabularNums>-5,343</title>
+      <text color="secondary" size="xs">Below adjusted allowance</text>
+    </grid-item>
+  </grid>
+  <divider color="subtle"/>
+  **What does this mean?**
+
+  Overall, the company is not showing net unexplained overspending in the complete monthly records.
+
+  Actual spending is approximately 1.18% below budget, while sales are approximately 0.34% below budget.
+
+  After sales adjustment, expenditure is still approximately 5,343 EUR units below the allowed budget.
+</box>
+
+This is an interesting finding: our dashboard should not assume the company has a problem everywhere. It should locate specific inefficient areas even when overall expenditure looks healthy.
+
+*Note: The workbook doesn't specify the financial scale beyond currency conversion, so these figures are expressed in EUR units as stored, not assumed to be thousands or millions.*
+
+## 5. Market-wise analysis
+
+The following is calculated from complete product-country-month groups.
+
+<Chart content={{"chartType":"bar","meta":{"description":"Preliminary sales-adjusted real overspend by market. Negative means below the sales-adjusted allowance. EUR units as stored."},"xKey":"market","series":[{"dataKey":"overspend","label":"Real overspend","valuePrefix":"€"}],"data":[{"market":"Business","overspend":377.59},{"market":"Central Eastern Europe","overspend":238.64},{"market":"Greater China","overspend":286.93},{"market":"Growth Markets","overspend":-121.56},{"market":"North America","overspend":-4084.58},{"market":"Western Europe","overspend":-2081.69}]}}/>
+
+| Market | Real overspend | Interpretation |
+|---|---:|---|
+| Business | +377.59 | Above allowance |
+| Central Eastern Europe | +238.64 | Above allowance |
+| Greater China | +286.93 | Above allowance |
+| Growth Markets | -121.56 | Below allowance |
+| North America | -4,084.58 | Below allowance |
+| Western Europe | -2,081.69 | Below allowance |
+
+### What should we do with this?
+
+**Business, CEE and Greater China**
+
+Investigate the product-country combinations contributing to the positive deviations. Even though their values are relatively small, identify whether the same combinations repeatedly exceed their adjusted allowance.
+
+**North America and Western Europe**
+
+These markets are below their sales-adjusted allowance. Investigate whether efficient expenditure patterns can be replicated in other markets, while checking that lower spending hasn't compromised growth.
+
+This is a better management recommendation than simply telling every market to reduce advertising.
+
+## 6. Actual best and worst product-country examples
+
+I also calculated preliminary annual rankings using the sales-adjusted overspend formula.
+
+Here are examples from the data:
+
+| Market | Product-country combination | Real overspend |
+|---|---|---:|
+| North America – Best | Electric Razor – US | -2,187.42 |
+| North America – Worst | Replacement Brush Heads – US | +864.67 |
+| Western Europe – Best | Hair Dryer – Netherlands | -1,507.10 |
+| Western Europe – Worst | Sonic Toothbrush – France | +191.73 |
+| Greater China – Best | Baby Bottle – Hong Kong | -334.65 |
+| Greater China – Worst | Electric Razor – China | +503.68 |
+| Growth Markets – Best | Water Flosser – Japan | -277.44 |
+| Growth Markets – Worst | Sonic Toothbrush – Brazil | +225.94 |
+| CEE – Best | Beard Trimmer – Romania | -125.72 |
+| CEE – Worst | Replacement Brush Heads – Hungary | +332.87 |
+| Business – Best | Baby Bottle – Hong Kong | -228.02 |
+| Business – Worst | Replacement Brush Heads – South Africa | +319.10 |
+
+<text color="secondary" size="xs">EUR units as stored. Preliminary rankings include some product-country pairs with incomplete months. They are examples for investigation, not final statistically validated rankings. The production dashboard should flag incomplete pairs and rank only eligible records.</text>
+
+**One interesting insight:** Replacement Brush Heads appears among the worst-performing combinations in both North America and Central Eastern Europe.
+
+That makes it a good candidate for a cross-market investigation.
+
+We should check whether the pattern is associated with local advertising, central advertising, a particular channel or just an isolated financial deviation.
+
+---
+
+# 5. Statistical approach: What should we actually implement?
+
+I would not recommend jumping straight into machine learning. The dataset has only 12 months of observations and no year column. We should prioritize explainable statistical methods.
+
+Here is the approach I recommend.
+
+| Method | Application | Why? |
+|---|---|---|
+| Median and MAD | Detect unusually high monthly deviations | Less sensitive to extreme values |
+| IQR | Identify outliers | Easy to explain to finance teams |
+| Rolling average | Detect persistent deviations | Avoid overreacting to one month |
+| Month-over-month change | Detect sudden changes | Identify abrupt spending shifts |
+| Cumulative deviation | Detect repeated overspending | Identify financially important patterns |
+| Peer-group comparison | Compare similar product-country pairs | Avoid comparing unlike businesses |
+
+### Proposed anomaly detection process
+
+**Step 1:** Calculate real overspend for every product-country-month.
+
+**Step 2:** Compare it against other observations in an appropriate peer group, preferably the same market and comparable product category.
+
+**Step 3:** Calculate robust Z-score.
+
+**Step 4:** Combine the statistical signal with financial materiality and persistence.
+
+**Step 5:** Assign a business status.
+
+<box border radius="lg" padding={3} gap={2}>
+  **Example anomaly classification**
+
+  <row align="center" justify="between">
+    Normal variation
+    <badge color="success">Normal</badge>
+  </row>
+  <text color="secondary" size="xs">No unusual statistical deviation or material financial exposure.</text>
+  <divider color="subtle"/>
+  <row align="center" justify="between">
+    Potential concern
+    <badge color="warning">Investigate</badge>
+  </row>
+  <text color="secondary" size="xs">Unusual deviation, but insufficient evidence of a persistent problem.</text>
+  <divider color="subtle"/>
+  <row align="center" justify="between">
+    Persistent adverse deviation
+    <badge color="danger">High priority</badge>
+  </row>
+  <text color="secondary" size="xs">Repeated adverse deviations combined with material financial exposure.</text>
+</box>
+
+Don't claim statistical significance solely from an anomaly score. With just one year of monthly data, we cannot establish reliable seasonal patterns or build a strong forecasting model. That requires more historical observations.
+
+---
+
+# 6. Visualizations I would prioritize using your dataset
+
+Now that we know the actual columns, these are the visualizations I would build.
+
+<box gap={3}>
+  <box gap={1}>
+    **Visualization 1: Local vs Central A&P expenditure**
+
+    <Chart content={{"chartType":"pie","meta":{"description":"Share of actual A&P expenditure by source, after duplicate removal and currency conversion. EUR units as stored."},"nameKey":"type","valueKey":"spend","series":[{"dataKey":"spend","label":"Spend","valueSuffix":" EUR"}],"data":[{"type":"Local A&P","spend":580659.4},{"type":"Central A&P","spend":59469.95}]}}/>
+    **Why:** Local advertising represents approximately 90.7% of the expenditure in the cleaned dataset. This helps prioritize the investigation while keeping central spending visible.
+  </box>
+  <divider color="subtle"/>
+  <box gap={1}>
+    **Visualization 2: Sales vs advertising growth**
+
+    <AsyncImage query="four quadrant sales growth versus advertising spending growth scatter plot business intelligence chart" aspectRatio="16:9" width="100%"/>
+    - X-axis: Sales growth.
+    - Y-axis: Spend growth.
+    - Bubble size: Total A&P expenditure.
+    - Color: Sales-adjusted overspend.
+
+    **Why:** Identifies which products are consuming more money without proportionate sales growth.
+  </box>
+  <divider color="subtle"/>
+  <box gap={1}>
+    **Visualization 3: Monthly overspend heatmap**
+
+    <AsyncImage query="monthly financial variance heatmap product country business analytics dashboard" aspectRatio="16:9" width="100%"/>
+    - Rows: Product-country combinations.
+    - Columns: January–December.
+    - Values: Real overspend.
+
+    **Why:** Reveals persistent deviations and months where spending becomes unusual.
+  </box>
+  <divider color="subtle"/>
+  <box gap={1}>
+    **Visualization 4: Market contribution waterfall**
+
+    <AsyncImage query="professional finance waterfall chart regional budget variance analysis dashboard" aspectRatio="16:9" width="100%"/>
+    - Start with total real overspend.
+    - Add market contributions.
+    - Break down each market into its products.
+
+    **Why:** Explains where the overall deviation originates.
+  </box>
+  <divider color="subtle"/>
+  <box gap={1}>
+    **Visualization 5: Best vs worst performance**
+
+    <AsyncImage query="enterprise financial analytics best worst performers comparison leaderboard dashboard" aspectRatio="16:9" width="100%"/>
+    - Three best combinations per market.
+    - Three worst combinations per market.
+    - Real overspend and percentage.
+    - Statistical status.
+    - Missing-data flag.
+
+    **Why:** Directly fulfills one of the most important judging requirements.
+  </box>
+</box>
+
+# 7. Three additional features I would build
+
+These are the features that can make the solution more than a reporting tool.
+
+### A. Spend efficiency transfer intelligence
+
+Suppose:
+
+- Hair Dryer – Netherlands is performing efficiently.
+- Replacement Brush Heads – Hungary is showing adverse deviation.
+
+The system should identify the difference and suggest investigating whether the effective spending practices in the Netherlands can be replicated in Hungary.
+
+It should not automatically recommend transferring budgets because these are different products and markets.
+
+**Why:** It turns benchmarking into strategic business learning.
+
+### B. A&P allocation simulator
+
+Create a what-if interface:
+
+<box border radius="lg" padding={3} gap={3}>
+  <title size="lg">Budget impact simulator</title>
+  {@body const [reduction,setReduction] = DIL.useState(15)}
+  {@body const [amount,setAmount] = DIL.useState(85000)}
+  <box gap={1}>
+    <label>Unexplained expenditure (EUR units)</label>
+    <input inputType="number" value={String(amount)} onChange={v=>setAmount(Math.max(0,Number(v)||0))}/>
+  </box>
+  <box gap={1}>
+    <row justify="between">
+      **Proposed reduction**
+      <title size="lg" color="success">{reduction}%</title>
+    </row>
+    <slider min={0} max={100} step={5} value={reduction} onChange={setReduction}/>
+  </box>
+  <divider color="subtle"/>
+  <grid columns={2} gap={2}>
+    <grid-item background="surface-secondary" radius="md" padding={2}>
+      <text color="secondary" size="xs">Potential savings</text>
+      <title size="xl" color="success" tabularNums>{(amount*reduction/100).toLocaleString("en-IN",{maximumFractionDigits:0})}</title>
+    </grid-item>
+    <grid-item background="surface-secondary" radius="md" padding={2}>
+      <text color="secondary" size="xs">Remaining deviation</text>
+      <title size="xl" tabularNums>{(amount*(1-reduction/100)).toLocaleString("en-IN",{maximumFractionDigits:0})}</title>
+    </grid-item>
+  </grid>
+  <caption>Illustrative scenario. Savings are potential reductions in unexplained spending, not guaranteed profit.</caption>
+</box>
+
+**Why:** It allows management to test financial scenarios before deciding on actions.
+
+### C. Explainable AI business analyst
+
+Create a button called `Explain this deviation`.
+
+On clicking it, the backend retrieves the selected product-country's actual metrics and generates:
+
+1. What happened?
+2. How much money is involved?
+3. What statistical evidence supports the finding?
+4. Which months contributed?
+5. What could explain it?
+6. What action should be taken?
+
+**Why:** It saves managers from manually interpreting dozens of charts and tables.
+
+---
+
+# 8. Final technical implementation plan
+
+I would build the application in this order.
+
+| Priority | Module | Main technology | Output |
+|---|---|---|---|
+| 1 | Excel ingestion | Pandas | Raw tables |
+| 2 | Data cleaning | Pandas, NumPy | Clean tables |
+| 3 | Currency conversion | Pandas | EUR financial data |
+| 4 | Market mapping | Pandas | Correct market classification |
+| 5 | Financial transformation | Pandas | Adjusted budget and overspend |
+| 6 | Statistical engine | SciPy, NumPy | Anomaly classifications |
+| 7 | Ranking engine | Pandas | Best and worst pairs |
+| 8 | Commentary engine | Python + LLM | Business recommendations |
+| 9 | API | FastAPI | JSON responses |
+| 10 | Dashboard | React + Plotly | Interactive executive application |
+
+### Required final outputs
+
+<box border radius="lg" padding={3} gap={2}>
+  <row align="center" gap={2}>
+    <icon name="file-spreadsheet" color="#16A36A" size="xl"/>
+    **1. transformed_data.xlsx**
+  </row>
+  - Clean transactions
+  - Currency conversion
+  - Market classification
+  - Monthly aggregation
+  - Financial calculations
+  - Data quality report
+  <divider color="subtle"/>
+  <row align="center" gap={2}>
+    <icon name="file-json" color="#D69A32" size="xl"/>
+    **2. dashboard_data.json**
+  </row>
+  - Executive KPIs
+  - Market performance
+  - Product-country rankings
+  - Monthly trends
+  - Anomaly results
+  - AI commentary
+  <divider color="subtle"/>
+  <row align="center" gap={2}>
+    <icon name="code" color="#3985E8" size="xl"/>
+    **3. Source code**
+  </row>
+  - Python ETL and analytics
+  - FastAPI backend
+  - React frontend
+  - Statistical algorithms
+  - Documentation and README
+</box>
+
+# 9. My final recommendation: What should we pitch to the judges?
+
+I would position the project around three major capabilities:
+
+<box border radius="xl" padding={3} gap={3}>
+  <title size="2xl" color="#3985E8">SpendSense AI</title>
+  **Don't just detect overspending. Discover unexplained spending and turn it into actionable financial intelligence.**
+  <divider color="subtle"/>
+  <title size="lg">Three pillars</title>
+  <row align="start" gap={3}>
+    <icon name="database" size="2xl" color="#3985E8"/>
+    <box flex="1" gap={1}>
+      **1. TRUST THE DATA**
+
+      Automated ETL, currency normalization, market mapping and transparent data-quality monitoring.
+    </box>
+  </row>
+  <row align="start" gap={3}>
+    <icon name="chart-no-axes-combined" size="2xl" color="#16A36A"/>
+    <box flex="1" gap={1}>
+      **2. FIND THE REAL DEVIATION**
+
+      Sales-adjusted expenditure, statistical anomaly detection, market benchmarking and rankings.
+    </box>
+  </row>
+  <row align="start" gap={3}>
+    <icon name="brain-circuit" size="2xl" color="#A078D8"/>
+    <box flex="1" gap={1}>
+      **3. ACT ON THE INSIGHT**
+
+      AI commentary, strategic recommendations and interactive budget simulations.
+    </box>
+  </row>
+</box>
+
+## What I suggest we do next
+
+Rather than building everything simultaneously, I would start with the most important part: the actual Python data transformation and financial calculation engine.
+
+We should first create and validate:
+
+1. The cleaned dataset.
+2. The EUR-converted dataset.
+3. The monthly product-country analytical table.
+4. The actual and adjusted budget calculations.
+5. The final 3 best and 3 worst rankings for all six markets.
+
+Once these are correct, the dashboard and AI commentary become much easier to implement.
+
+**The biggest opportunity in this hackathon is to demonstrate that we can distinguish justified spending from genuinely unexplained expenditure, and prove every conclusion with the underlying data.**
+
+---
+
+If you want, I can:
+
+- Explain why this ETL sequence
+- Detail anomaly detection steps
+- Propose next visualization to build
+
+=== ASSISTANT (node: 4312bb16-b2cd-479c-9413-c43c474d05ae) ===
+# 3. Recommended ETL approach for this exact workbook
+
+I would use the following transformation sequence.
+
+<box border radius="lg" padding={3} gap={2}>
+  **Raw transaction data**
+
+  <text color="secondary" size="xs">8,780 records before cleaning</text>
+  <box background="surface-secondary" radius="md" padding={2} align="center">
+    Remove 28 duplicate rows
+  </box>
+  <box align="center"><icon name="arrow-down" color="secondary"/></box>
+  <box background="surface-secondary" radius="md" padding={2} align="center">
+    Normalize business codes, market labels and metric names
+  </box>
+  <box align="center"><icon name="arrow-down" color="secondary"/></box>
+  <box background="surface-secondary" radius="md" padding={2} align="center">
+    Join products, currencies and market reference tables
+  </box>
+  <box align="center"><icon name="arrow-down" color="secondary"/></box>
+  <box background="surface-secondary" radius="md" padding={2} align="center">
+    Convert financial values to EUR and normalize expense signs
+  </box>
+  <box align="center"><icon name="arrow-down" color="secondary"/></box>
+  <box background="surface-secondary" radius="md" padding={2} align="center">
+    Pivot financial metrics and aggregate across channels/cost centers
+  </box>
+  <box align="center"><icon name="arrow-down" color="secondary"/></box>
+  <box background="rgba(16,185,129,0.10)" radius="md" padding={3} align="center">
+    **Final analytical dataset**
+
+    <text color="secondary" size="xs">Product × Country × Market × Month</text>
+  </box>
+</box>
+
+### Step 1. Normalize the financial metrics
+
+Create these four analytical columns:
+
+| Original metric | New column |
+|---|---|
+| Advertising & Promotion Local | `local_ap_actual_eur` |
+| Advertising & Promotion Central | `central_ap_actual_eur` |
+| Total Sales | `actual_sales_eur` |
+| Total Sales budget | `budget_sales_eur` |
+
+Also create their corresponding budget expenditure columns.
+
+Keep `Other Selling Expenses` separate. It is not part of the A&P calculation requested by the problem statement.
+
+### Step 2. Correctly classify markets
+
+I recommend using the reference market table as the source of truth.
+
+Based on the observed codes, normalize:
+
+| Transaction business code | Market |
+|---|---|
+| WEU | Western Europe |
+| GCH | Greater China |
+| NAM | North America |
+| CEE | Central Eastern Europe |
+| GRM | Growth Markets |
+| NON | Business |
+
+Also, whenever `business_indicator = Y`, assign the row to `Business`, regardless of its ordinary market mapping.
+
+This means the `Business` market contains both global-business rows and rows without a specific market code.
+
+The dataset has 1,672 rows meeting one of these two conditions after duplicate removal.
+
+### Step 3. Convert currency
+
+Join the currency table using `currency_description`.
+
+```python
+df["actual_eur"] = (
+    df["actual_amount_local_currency"]
+    / df["local_currency_per_eur"]
+)
+```
+
+For A&P expenditure, multiply by -1 after conversion.
+
+For sales, retain the positive sign.
+
+### Step 4. Aggregate data
+
+The raw data is distributed across sales channels and cost centers.
+
+For example, one product in Germany may have:
+
+- Online advertising.
+- Retail advertising.
+- Distributor advertising.
+- Central advertising allocations.
+- Sales from all three channels.
+
+Aggregate these before comparing sales with expenditure.
+
+The analytical grain should be:
+
+```text
+Month
+  └── Market
+       └── Country
+            └── Product
+                 ├── Local A&P actual
+                 ├── Local A&P budget
+                 ├── Central A&P actual
+                 ├── Central A&P budget
+                 ├── Total A&P actual
+                 ├── Total A&P budget
+                 ├── Actual sales
+                 └── Budget sales
+```
+
+### Step 5. Missing-data handling
+
+Create two versions of the output:
+
+- `transformed_data.xlsx`: includes quality flags and original records.
+- `analytics_data.json`: contains validated analytical records and their calculation status.
+
+For a group with missing actual or budget amounts, don't silently substitute zero. Mark its relevant financial metric as incomplete.
+
+---
+
+# 4. What the actual numbers are already telling us
+
+Here are some preliminary findings calculated after deduplication, currency conversion and the market mapping described above.
+
+<box border radius="lg" padding={3} gap={3}>
+  <title size="lg">Preliminary financial overview</title>
+  <badge color="warning">Incomplete records excluded from this comparison</badge>
+  <grid columns={2} gap={3}>
+    <grid-item>
+      <text color="secondary" size="xs">Actual A&P spend</text>
+      <title size="2xl" tabularNums>632,088</title>
+      <text color="secondary" size="xs">EUR units as stored</text>
+    </grid-item>
+    <grid-item>
+      <text color="secondary" size="xs">Budget A&P spend</text>
+      <title size="2xl" tabularNums>639,628</title>
+      <text color="secondary" size="xs">EUR units as stored</text>
+    </grid-item>
+    <grid-item>
+      <text color="secondary" size="xs">Sales-adjusted budget</text>
+      <title size="2xl" tabularNums>637,431</title>
+    </grid-item>
+    <grid-item>
+      <text color="secondary" size="xs">Real overspend</text>
+      <title size="2xl" color="success" tabularNums>-5,343</title>
+      <text color="secondary" size="xs">Below adjusted allowance</text>
+    </grid-item>
+  </grid>
+  <divider color="subtle"/>
+  **What does this mean?**
+
+  Overall, the company is not showing net unexplained overspending in the complete monthly records.
+
+  Actual spending is approximately 1.18% below budget, while sales are approximately 0.34% below budget.
+
+  After sales adjustment, expenditure is still approximately 5,343 EUR units below the allowed budget.
+</box>
+
+This is an interesting finding: our dashboard should not assume the company has a problem everywhere. It should locate specific inefficient areas even when overall expenditure looks healthy.
+
+*Note: The workbook doesn't specify the financial scale beyond currency conversion, so these figures are expressed in EUR units as stored, not assumed to be thousands or millions.*
+
+## 5. Market-wise analysis
+
+The following is calculated from complete product-country-month groups.
+
+<Chart content={{"chartType":"bar","meta":{"description":"Preliminary sales-adjusted real overspend by market. Negative means below the sales-adjusted allowance. EUR units as stored."},"xKey":"market","series":[{"dataKey":"overspend","label":"Real overspend","valuePrefix":"€"}],"data":[{"market":"Business","overspend":377.59},{"market":"Central Eastern Europe","overspend":238.64},{"market":"Greater China","overspend":286.93},{"market":"Growth Markets","overspend":-121.56},{"market":"North America","overspend":-4084.58},{"market":"Western Europe","overspend":-2081.69}]}}/>
+
+| Market | Real overspend | Interpretation |
+|---|---:|---|
+| Business | +377.59 | Above allowance |
+| Central Eastern Europe | +238.64 | Above allowance |
+| Greater China | +286.93 | Above allowance |
+| Growth Markets | -121.56 | Below allowance |
+| North America | -4,084.58 | Below allowance |
+| Western Europe | -2,081.69 | Below allowance |
+
+### What should we do with this?
+
+**Business, CEE and Greater China**
+
+Investigate the product-country combinations contributing to the positive deviations. Even though their values are relatively small, identify whether the same combinations repeatedly exceed their adjusted allowance.
+
+**North America and Western Europe**
+
+These markets are below their sales-adjusted allowance. Investigate whether efficient expenditure patterns can be replicated in other markets, while checking that lower spending hasn't compromised growth.
+
+This is a better management recommendation than simply telling every market to reduce advertising.
+
+## 6. Actual best and worst product-country examples
+
+I also calculated preliminary annual rankings using the sales-adjusted overspend formula.
+
+Here are examples from the data:
+
+| Market | Product-country combination | Real overspend |
+|---|---|---:|
+| North America – Best | Electric Razor – US | -2,187.42 |
+| North America – Worst | Replacement Brush Heads – US | +864.67 |
+| Western Europe – Best | Hair Dryer – Netherlands | -1,507.10 |
+| Western Europe – Worst | Sonic Toothbrush – France | +191.73 |
+| Greater China – Best | Baby Bottle – Hong Kong | -334.65 |
+| Greater China – Worst | Electric Razor – China | +503.68 |
+| Growth Markets – Best | Water Flosser – Japan | -277.44 |
+| Growth Markets – Worst | Sonic Toothbrush – Brazil | +225.94 |
+| CEE – Best | Beard Trimmer – Romania | -125.72 |
+| CEE – Worst | Replacement Brush Heads – Hungary | +332.87 |
+| Business – Best | Baby Bottle – Hong Kong | -228.02 |
+| Business – Worst | Replacement Brush Heads – South Africa | +319.10 |
+
+<text color="secondary" size="xs">EUR units as stored. Preliminary rankings include some product-country pairs with incomplete months. They are examples for investigation, not final statistically validated rankings. The production dashboard should flag incomplete pairs and rank only eligible records.</text>
+
+**One interesting insight:** Replacement Brush Heads appears among the worst-performing combinations in both North America and Central Eastern Europe.
+
+That makes it a good candidate for a cross-market investigation.
+
+We should check whether the pattern is associated with local advertising, central advertising, a particular channel or just an isolated financial deviation.
+
+---
+
+
+
+=== ASSISTANT (node: a7a9bd29-1009-4ad1-a0e4-839fb897a048) ===
+# 5. Statistical approach: What should we actually implement?
+
+I would not recommend jumping straight into machine learning. The dataset has only 12 months of observations and no year column. We should prioritize explainable statistical methods.
+
+Here is the approach I recommend.
+
+| Method | Application | Why? |
+|---|---|---|
+| Median and MAD | Detect unusually high monthly deviations | Less sensitive to extreme values |
+| IQR | Identify outliers | Easy to explain to finance teams |
+| Rolling average | Detect persistent deviations | Avoid overreacting to one month |
+| Month-over-month change | Detect sudden changes | Identify abrupt spending shifts |
+| Cumulative deviation | Detect repeated overspending | Identify financially important patterns |
+| Peer-group comparison | Compare similar product-country pairs | Avoid comparing unlike businesses |
+
+### Proposed anomaly detection process
+
+**Step 1:** Calculate real overspend for every product-country-month.
+
+**Step 2:** Compare it against other observations in an appropriate peer group, preferably the same market and comparable product category.
+
+**Step 3:** Calculate robust Z-score.
+
+**Step 4:** Combine the statistical signal with financial materiality and persistence.
+
+**Step 5:** Assign a business status.
+
+<box border radius="lg" padding={3} gap={2}>
+  **Example anomaly classification**
+
+  <row align="center" justify="between">
+    Normal variation
+    <badge color="success">Normal</badge>
+  </row>
+  <text color="secondary" size="xs">No unusual statistical deviation or material financial exposure.</text>
+  <divider color="subtle"/>
+  <row align="center" justify="between">
+    Potential concern
+    <badge color="warning">Investigate</badge>
+  </row>
+  <text color="secondary" size="xs">Unusual deviation, but insufficient evidence of a persistent problem.</text>
+  <divider color="subtle"/>
+  <row align="center" justify="between">
+    Persistent adverse deviation
+    <badge color="danger">High priority</badge>
+  </row>
+  <text color="secondary" size="xs">Repeated adverse deviations combined with material financial exposure.</text>
+</box>
+
+Don't claim statistical significance solely from an anomaly score. With just one year of monthly data, we cannot establish reliable seasonal patterns or build a strong forecasting model. That requires more historical observations.
+
+---
+
+# 6. Visualizations I would prioritize using your dataset
+
+Now that we know the actual columns, these are the visualizations I would build.
+
+<box gap={3}>
+  <box gap={1}>
+    **Visualization 1: Local vs Central A&P expenditure**
+
+    <Chart content={{"chartType":"pie","meta":{"description":"Share of actual A&P expenditure by source, after duplicate removal and currency conversion. EUR units as stored."},"nameKey":"type","valueKey":"spend","series":[{"dataKey":"spend","label":"Spend","valueSuffix":" EUR"}],"data":[{"type":"Local A&P","spend":580659.4},{"type":"Central A&P","spend":59469.95}]}}/>
+    **Why:** Local advertising represents approximately 90.7% of the expenditure in the cleaned dataset. This helps prioritize the investigation while keeping central spending visible.
+  </box>
+  <divider color="subtle"/>
+  <box gap={1}>
+    **Visualization 2: Sales vs advertising growth**
+
+    <AsyncImage query="four quadrant sales growth versus advertising spending growth scatter plot business intelligence chart" aspectRatio="16:9" width="100%"/>
+    - X-axis: Sales growth.
+    - Y-axis: Spend growth.
+    - Bubble size: Total A&P expenditure.
+    - Color: Sales-adjusted overspend.
+
+    **Why:** Identifies which products are consuming more money without proportionate sales growth.
+  </box>
+  <divider color="subtle"/>
+  <box gap={1}>
+    **Visualization 3: Monthly overspend heatmap**
+
+    <AsyncImage query="monthly financial variance heatmap product country business analytics dashboard" aspectRatio="16:9" width="100%"/>
+    - Rows: Product-country combinations.
+    - Columns: January–December.
+    - Values: Real overspend.
+
+    **Why:** Reveals persistent deviations and months where spending becomes unusual.
+  </box>
+  <divider color="subtle"/>
+  <box gap={1}>
+    **Visualization 4: Market contribution waterfall**
+
+    <AsyncImage query="professional finance waterfall chart regional budget variance analysis dashboard" aspectRatio="16:9" width="100%"/>
+    - Start with total real overspend.
+    - Add market contributions.
+    - Break down each market into its products.
+
+    **Why:** Explains where the overall deviation originates.
+  </box>
+  <divider color="subtle"/>
+  <box gap={1}>
+    **Visualization 5: Best vs worst performance**
+
+    <AsyncImage query="enterprise financial analytics best worst performers comparison leaderboard dashboard" aspectRatio="16:9" width="100%"/>
+    - Three best combinations per market.
+    - Three worst combinations per market.
+    - Real overspend and percentage.
+    - Statistical status.
+    - Missing-data flag.
+
+    **Why:** Directly fulfills one of the most important judging requirements.
+  </box>
+</box>
+
+# 7. Three additional features I would build
+
+These are the features that can make the solution more than a reporting tool.
+
+### A. Spend efficiency transfer intelligence
+
+Suppose:
+
+- Hair Dryer – Netherlands is performing efficiently.
+- Replacement Brush Heads – Hungary is showing adverse deviation.
+
+The system should identify the difference and suggest investigating whether the effective spending practices in the Netherlands can be replicated in Hungary.
+
+It should not automatically recommend transferring budgets because these are different products and markets.
+
+**Why:** It turns benchmarking into strategic business learning.
+
+### B. A&P allocation simulator
+
+Create a what-if interface:
+
+<box border radius="lg" padding={3} gap={3}>
+  <title size="lg">Budget impact simulator</title>
+  {@body const [reduction,setReduction] = DIL.useState(15)}
+  {@body const [amount,setAmount] = DIL.useState(85000)}
+  <box gap={1}>
+    <label>Unexplained expenditure (EUR units)</label>
+    <input inputType="number" value={String(amount)} onChange={v=>setAmount(Math.max(0,Number(v)||0))}/>
+  </box>
+  <box gap={1}>
+    <row justify="between">
+      **Proposed reduction**
+      <title size="lg" color="success">{reduction}%</title>
+    </row>
+    <slider min={0} max={100} step={5} value={reduction} onChange={setReduction}/>
+  </box>
+  <divider color="subtle"/>
+  <grid columns={2} gap={2}>
+    <grid-item background="surface-secondary" radius="md" padding={2}>
+      <text color="secondary" size="xs">Potential savings</text>
+      <title size="xl" color="success" tabularNums>{(amount*reduction/100).toLocaleString("en-IN",{maximumFractionDigits:0})}</title>
+    </grid-item>
+    <grid-item background="surface-secondary" radius="md" padding={2}>
+      <text color="secondary" size="xs">Remaining deviation</text>
+      <title size="xl" tabularNums>{(amount*(1-reduction/100)).toLocaleString("en-IN",{maximumFractionDigits:0})}</title>
+    </grid-item>
+  </grid>
+  <caption>Illustrative scenario. Savings are potential reductions in unexplained spending, not guaranteed profit.</caption>
+</box>
+
+**Why:** It allows management to test financial scenarios before deciding on actions.
+
+### C. Explainable AI business analyst
+
+Create a button called `Explain this deviation`.
+
+On clicking it, the backend retrieves the selected product-country's actual metrics and generates:
+
+1. What happened?
+2. How much money is involved?
+3. What statistical evidence supports the finding?
+4. Which months contributed?
+5. What could explain it?
+6. What action should be taken?
+
+**Why:** It saves managers from manually interpreting dozens of charts and tables.
+
+---
+
+# 8. Final technical implementation plan
+
+I would build the application in this order.
+
+| Priority | Module | Main technology | Output |
+|---|---|---|---|
+| 1 | Excel ingestion | Pandas | Raw tables |
+| 2 | Data cleaning | Pandas, NumPy | Clean tables |
+| 3 | Currency conversion | Pandas | EUR financial data |
+| 4 | Market mapping | Pandas | Correct market classification |
+| 5 | Financial transformation | Pandas | Adjusted budget and overspend |
+| 6 | Statistical engine | SciPy, NumPy | Anomaly classifications |
+| 7 | Ranking engine | Pandas | Best and worst pairs |
+| 8 | Commentary engine | Python + LLM | Business recommendations |
+| 9 | API | FastAPI | JSON responses |
+| 10 | Dashboard | React + Plotly | Interactive executive application |
+
+### Required final outputs
+
+<box border radius="lg" padding={3} gap={2}>
+  <row align="center" gap={2}>
+    <icon name="file-spreadsheet" color="#16A36A" size="xl"/>
+    **1. transformed_data.xlsx**
+  </row>
+  - Clean transactions
+  - Currency conversion
+  - Market classification
+  - Monthly aggregation
+  - Financial calculations
+  - Data quality report
+  <divider color="subtle"/>
+  <row align="center" gap={2}>
+    <icon name="file-json" color="#D69A32" size="xl"/>
+    **2. dashboard_data.json**
+  </row>
+  - Executive KPIs
+  - Market performance
+  - Product-country rankings
+  - Monthly trends
+  - Anomaly results
+  - AI commentary
+  <divider color="subtle"/>
+  <row align="center" gap={2}>
+    <icon name="code" color="#3985E8" size="xl"/>
+    **3. Source code**
+  </row>
+  - Python ETL and analytics
+  - FastAPI backend
+  - React frontend
+  - Statistical algorithms
+  - Documentation and README
+</box>
+
+# 9. My final recommendation: What should we pitch to the judges?
+
+I would position the project around three major capabilities:
+
+<box border radius="xl" padding={3} gap={3}>
+  <title size="2xl" color="#3985E8">SpendSense AI</title>
+  **Don't just detect overspending. Discover unexplained spending and turn it into actionable financial intelligence.**
+  <divider color="subtle"/>
+  <title size="lg">Three pillars</title>
+  <row align="start" gap={3}>
+    <icon name="database" size="2xl" color="#3985E8"/>
+    <box flex="1" gap={1}>
+      **1. TRUST THE DATA**
+
+      Automated ETL, currency normalization, market mapping and transparent data-quality monitoring.
+    </box>
+  </row>
+  <row align="start" gap={3}>
+    <icon name="chart-no-axes-combined" size="2xl" color="#16A36A"/>
+    <box flex="1" gap={1}>
+      **2. FIND THE REAL DEVIATION**
+
+      Sales-adjusted expenditure, statistical anomaly detection, market benchmarking and rankings.
+    </box>
+  </row>
+  <row align="start" gap={3}>
+    <icon name="brain-circuit" size="2xl" color="#A078D8"/>
+    <box flex="1" gap={1}>
+      **3. ACT ON THE INSIGHT**
+
+      AI commentary, strategic recommendations and interactive budget simulations.
+    </box>
+  </row>
+</box>
+
+## What I suggest we do next
+
+Rather than building everything simultaneously, I would start with the most important part: the actual Python data transformation and financial calculation engine.
+
+We should first create and validate:
+
+1. The cleaned dataset.
+2. The EUR-converted dataset.
+3. The monthly product-country analytical table.
+4. The actual and adjusted budget calculations.
+5. The final 3 best and 3 worst rankings for all six markets.
+
+Once these are correct, the dashboard and AI commentary become much easier to implement.
+
+**The biggest opportunity in this hackathon is to demonstrate that we can distinguish justified spending from genuinely unexplained expenditure, and prove every conclusion with the underlying data.**
+

@@ -1,0 +1,88 @@
+=== SLIDE 1 ===
+Business Deviation Analysis & Commentary
+Created By: 
+Date: November 2026
+Presentation cover slide example: Vertical white logo on blue background
+
+=== SLIDE 2 ===
+Business Deviation Analysis & Commentary
+OBJECTIVE:
+Build a 
+data-driven solution
+ that finds where the company’s 
+Advertising & Promotion
+ money really went and explains the 
+deviations that matter
+ in clear business commentary.
+BUSINESS CONTEXT:
+Around 
+€650 million
+ is spent each year on Advertising & Promotion across 
+18 product units
+ and 
+21 countries
+, tracked monthly as 
+actual vs budget
+.
+Spending more than budget is not always bad – if 
+sales grew too
+, the extra spend is justified. Today, separating 
+real overspend
+ from normal variation is a 
+manual effort
+.
+EXPECTED OUTCOME:
+Executive dashboard with commentary (REACT)
+Detect real deviations
+ with 
+statistical approaches
+, after necessary transformations for 
+sales performance data
+.
+Present the data quality checks after performing the ETL process in the UI.
+Name the 
+3 best and 3 worst 
+product+ country pairs in every market, with 
+statistically backed commentary
+. Additionally, generate actionable 
+strategic commentaries 
+to maximize the overall score.
+WHAT TO SUBMIT:
+Your 
+React app + the JSON file it loads
+, your 
+transformed data (one Excel)
+ and your 
+code
+.
+DATA: advertising_promotion_data.xlsx – sheets transactions · products · currencies · markets (participants folder)
+Spend not explained by sales
+
+=== SLIDE 3 ===
+How the finance team reads the numbers
+Before anyone looks for deviations, the finance team agrees on three things – simply how the business has always read its numbers.
+WHERE EACH ROW BELONGS:
+Every country belongs to a geographic market, but some rows are reported in one shared market called 
+Business
+ instead. This happens when a row is marked as 
+global business
+, or when it has 
+no specific market code
+. Either one is enough.
+ONE LANGUAGE FOR MONEY:
+Each country closes its books in its own currency, and treasury publishes one rate per currency – 
+how many local units one euro buys
+. A rupee is not a pound, so nothing can be added across countries until every amount 
+speaks euro
+.
+A FAIR VIEW OF SPENDING:
+A manager who spends more than budgeted is not automatically in trouble. If 
+sales grew by the same proportion
+, the business simply earned a bigger allowance – that is what the budget would have allowed at the sales actually achieved. Only the spend 
+beyond that allowance
+ is real overspend, and that is the number leadership wants to see.
+Real overspend  =  Actual spend  −  ( Budget spend  ×  Actual sales  ÷  Budget sales )
+
+=== SLIDE 4 ===
+
+

@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Build outputs
+dist/
+frontend/dist/
+.vite/
+frontend/.vite/
+
+# OS and Environment
+.DS_Store
+Thumbs.db
+*.log
